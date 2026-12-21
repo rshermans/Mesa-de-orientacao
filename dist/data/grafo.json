@@ -1,0 +1,4119 @@
+{
+  "gerado_em": "2026-12-21T12:25:39Z",
+  "nos": [
+    {
+      "id": "CLAUDE",
+      "titulo": "Tese-RELIA",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q1",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 10,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Teste-de-autoria",
+      "titulo": "Ensaios fictícios de autoria",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Desenvolvimento-Skills",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "dalila"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Protocolo",
+      "titulo": "Estudo B · Da prática de leitura à autoria de uma skill",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Estudo-Docentes",
+      "estado": "proposta",
+      "prioridade": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 13,
+      "fonte_canvas": true
+    },
+    {
+      "id": "Conformidade",
+      "titulo": "Condições para avançar com os estudos A e B",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Etica-UMinho",
+      "estado": "proposta",
+      "prioridade": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 10,
+      "fonte_canvas": true
+    },
+    {
+      "id": "Catalogo",
+      "titulo": "Catálogo da revisão · 16 de dezembro de 2026",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Revisao-Bibliografica",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 155,
+      "fonte_canvas": true
+    },
+    {
+      "id": "Orientacao",
+      "titulo": "Para discussão com a Prof.ª Sílvia",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 11,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Revisao",
+      "titulo": "Autoria da instrução e autoria do juízo",
+      "tipo": "projeto",
+      "eixo": "",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 16,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Fila",
+      "titulo": "Coordenação · RELIA 2.3",
+      "tipo": "area",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 11,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Operacao",
+      "titulo": "Operação local",
+      "tipo": "area",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 2,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Integridade",
+      "titulo": "Antes de citar",
+      "tipo": "area",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 3,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Metodo",
+      "titulo": "Rotina de investigação",
+      "tipo": "area",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Transferencia",
+      "titulo": "Transferência",
+      "tipo": "area",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 7,
+      "fonte_canvas": true
+    },
+    {
+      "id": "Nota",
+      "titulo": "Pergunta",
+      "tipo": "conceito",
+      "eixo": "",
+      "projeto": "",
+      "estado": "proposta",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 1,
+      "fonte_canvas": false
+    },
+    {
+      "id": "_index",
+      "titulo": "RELIA Skills · 2.3",
+      "tipo": "indice",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 17,
+      "fonte_canvas": false
+    },
+    {
+      "id": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "titulo": "Avaliação das fontes para a tese RELIA Skills — v0.1",
+      "tipo": "relatorio",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "titulo": "Revisão dos capítulos 3 a 5",
+      "tipo": "relatorio",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "autoria-e-literacia-de-skills_v0.1",
+      "titulo": "Autoria e literacia de skills",
+      "tipo": "conceito",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 1,
+      "fonte_canvas": false
+    },
+    {
+      "id": "avaliacao-e-efeitos-de-skills_v0.1",
+      "titulo": "Avaliação e efeitos de skills",
+      "tipo": "conceito",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila"
+      ],
+      "grau": 2,
+      "fonte_canvas": false
+    },
+    {
+      "id": "skill-como-artefacto-linguistico_v0.1",
+      "titulo": "Skill como artefacto linguístico-procedimental",
+      "tipo": "conceito",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 0,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F01",
+      "titulo": "Agent Skills橙皮书给AI装技能的完全指南 (花叔)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F02",
+      "titulo": "Agents, Robots, And Us Skill Partnerships In The Age Of AI (McKinsey Global",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F03",
+      "titulo": "AI AGENT SKILLS FOR CLAUDE, CODEX, AND BEYOND The Beginner’s Guide to Building",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F04",
+      "titulo": "AI in Early Education Integrating Artificial Intelligence for Inclusive and",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F05",
+      "titulo": "Analytical Skills for AI and Data Science Building Skills for an AI-Driven",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F06",
+      "titulo": "Annexe – Relevance and Impact of the RELIA Project for Public Administration",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F07",
+      "titulo": "Build the Dreaming Loop Keep Your Second Brain Accurate While You Sleep (",
+      "tipo": "fonte",
+      "eixo": "Memória e método",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F08",
+      "titulo": "Claude Code + Obsidian The AI Second Brain Playbook Build Your AIs Long Term",
+      "tipo": "fonte",
+      "eixo": "Memória e método",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F09",
+      "titulo": "Como ler livros (Mortimer Jerome Adler  Charles van Doren)",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F10",
+      "titulo": "Criando um Segundo Cérebro Um método comprovado para organizar sua vida digital",
+      "tipo": "fonte",
+      "eixo": "Memória e método",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F11",
+      "titulo": "dissertacao_completa",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F12",
+      "titulo": "dissertacao_texto_extraido",
+      "tipo": "fonte",
+      "eixo": "Duplicação a verificar",
+      "projeto": "",
+      "estado": "sem texto",
+      "prioridade": "excluída",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F13",
+      "titulo": "Estratégias de leitura para ler e compreender melhor (Souza, Ismar [Souza,",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F14",
+      "titulo": "Future-Ready with Generative AI Skills, Mindsets, and Stories in the Age of",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F15",
+      "titulo": "Game AI (TAKANO, Toshiaki ICHIMURA, Takumi KANOH etc.)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F16",
+      "titulo": "How AI Impacts Skill Formation (Judy Hanwen Shen  Alex Tamkin)",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 12,
+      "fonte_canvas": true
+    },
+    {
+      "id": "F17",
+      "titulo": "Know Thy Second Brain The Art of Collaborating with AI and Yourself (Tran,",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F18",
+      "titulo": "Leitura Eficiente - Como Ler Mais e Melhor (Souza, Ismar [Souza, Ismar])",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F19",
+      "titulo": "PhD4Moz_Relatorio_Atividades_PT",
+      "tipo": "fonte",
+      "eixo": "Memória e método",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F20",
+      "titulo": "RELIA_AI_Mediated_Literary_Reading_vdef",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F21",
+      "titulo": "SINGAPOREAN EDUCATION STUDENTS’ PERCEPTIONS OF KNOWLEDGE AND SKILLS AS IMPORTANT",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F22",
+      "titulo": "SkillNet Create, Evaluate, and Connect AI Skills ( etc.)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 8,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F23",
+      "titulo": "Skills for AI Agents Building Context with Dynamic Skills for Agentic Systems",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 7,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F24",
+      "titulo": "the-cambridge-handbook-of-the-law-ethics-and-policy-of-artificial-intelligence",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F25",
+      "titulo": "2084 and the AI Revolution (John C. Lennox)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F26",
+      "titulo": "A Brief History of Intelligence Evolution, AI, and the Five Breakthroughs",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F27",
+      "titulo": "A Era da IA (Eric Schmidt, Henry A. Kissinger etc.)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F28",
+      "titulo": "Actionable Gamification (YU-KAI CHOU)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F29",
+      "titulo": "AI  its nature and future (Boden, Margaret A., author)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 9,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F30",
+      "titulo": "AI Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F31",
+      "titulo": "AI for School Teachers (Rose Luckin, Karine George, Mutlu Cukurova.)",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F32",
+      "titulo": "AI Its Nature and Future (Margaret A. Boden)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 9,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F33",
+      "titulo": "AI narratives a history of imaginative thinking about intelligent machines",
+      "tipo": "fonte",
+      "eixo": "Mediação da leitura",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F34",
+      "titulo": "AI Philosophy Philosophical Ideas Generated by Artificial Intelligence (Stotle,",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F35",
+      "titulo": "Algorithm Design (Jon Kleinberg, Éva Tardos)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F36",
+      "titulo": "Algorithms to Live By The Computer Science of Human Decisions (Brian Christian,",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F37",
+      "titulo": "Apocalyptic AI Visions of Heaven in Robotics, Artificial Intelligence, and",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F38",
+      "titulo": "Artificial Intelligence (Melanie Mitchell)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F39",
+      "titulo": "Artificial Intelligence A Modern Approach (4th ed.) (Stuart Russell, Peter",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F40",
+      "titulo": "Autonomous Agents From Self-Control to Autonomy (Alfred R. Mele)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 8,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F41",
+      "titulo": "Brave New Words How AI Will Revolutionize Education (and Why Thats a Good",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F42",
+      "titulo": "Co-Intelligence Living and Working with AI (Mollick, Ethan)",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F43",
+      "titulo": "Competir en la era de la IA - Competing in the Age of AI (Spanish Edition)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F44",
+      "titulo": "Complexity A Guided Tour (Melanie Mitchell)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F45",
+      "titulo": "Deep Learning (Ian Goodfellow, Yoshua Bengio etc.)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F46",
+      "titulo": "Determined to Believe The Sovereignty of God, Freedom, Faith and Human (John",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F47",
+      "titulo": "Ethics of Artificial Intelligence (Matthew Liao)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F48",
+      "titulo": "Faith in the Age of AI (Dan Scott)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F49",
+      "titulo": "God and Stephen Hawking Whose Design Is It Anyway (John C. Lennox [Lennox,",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F50",
+      "titulo": "Grokking Artificial Intelligence Algorithms (Rishal Hurbans)",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F51",
+      "titulo": "How to Teach AI Weaving Strategies and Activities Into Any Content Area (Rachelle",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F52",
+      "titulo": "Introduction to the Theory of Computation, Third International Edition (Michael",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F53",
+      "titulo": "Life 3.0 Being Human in the Age of Artificial intelligence (Max Tegmark)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F54",
+      "titulo": "Nexus A Brief History of Information Networks from the Stone Age to AI (Yuval",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F55",
+      "titulo": "O Cérebro Ideológico (Leor Zmigrod)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F56",
+      "titulo": "Philosophy of Complex Systems (Cliff A. Hooker, Dov M. Gabbay etc.)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F57",
+      "titulo": "Practical AI Strategies Engaging with Generative AI in Education (Leon Furze)",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F58",
+      "titulo": "Race After Technology Abolitionist Tools for the New Jim Code (Ruha Benjamin)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F59",
+      "titulo": "Robot Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F60",
+      "titulo": "T-Minus AI (Michael Kanaan)",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F61",
+      "titulo": "Teaching with AI A Practical Guide to a New Era of Human Learning (Jos Antonio",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F62",
+      "titulo": "The AI Con How to Fight Big Techs Hype and Create the Future We Want (Emily",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F63",
+      "titulo": "The AI Mirror - How to Reclaim Our Humanity in an Age of Machine Thinking",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F64",
+      "titulo": "The Algorithm How AI Decides Who Gets Hired, Monitored, Promoted, and Fired",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F65",
+      "titulo": "The Atlas of AI Power, Politics, and the Planetary Costs of Artificial Intelligence",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F66",
+      "titulo": "The Coming Wave Technology, Power, and the Twenty-first Centurys Greatest",
+      "tipo": "fonte",
+      "eixo": "Contexto e fronteiras",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "contextual",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 4,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F67",
+      "titulo": "The Ethics of Artificial Intelligence Principles, Challenges, and Opportunities",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F68",
+      "titulo": "The Fourth Revolution How the infosphere is reshaping human reality (Luciano",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F69",
+      "titulo": "The Master Algorithm How the Quest for the Ultimate Learning Machine Will",
+      "tipo": "fonte",
+      "eixo": "Arquitetura e instrução",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ],
+      "grau": 6,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F70",
+      "titulo": "The Oxford Handbook of Ethics of AI (Markus D. Dubber, Frank Pasquale, Sunit",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F71",
+      "titulo": "The Philosophy of Artificial Intelligence (Alex Wood)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F72",
+      "titulo": "The Political Philosophy of AI (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "eixo": "Ética e autonomia",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "complementar",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "F73",
+      "titulo": "The Skill Code How to Save Human Ability in an Age of Intelligent Machines",
+      "tipo": "fonte",
+      "eixo": "Autoria e transferência",
+      "projeto": "",
+      "estado": "parcial",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ],
+      "grau": 11,
+      "fonte_canvas": true
+    },
+    {
+      "id": "REGISTO_BIBLIOGRAFICO_v0.1",
+      "titulo": "Registo bibliográfico e de proveniência — v0.1",
+      "tipo": "fonte",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 0,
+      "fonte_canvas": false
+    },
+    {
+      "id": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "titulo": "Mapa de conhecimento — RELIA Skills",
+      "tipo": "sintese",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 5,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Sintese",
+      "titulo": "De uma instrução melhor à aprendizagem do autor",
+      "tipo": "sintese",
+      "eixo": "",
+      "projeto": "",
+      "estado": "",
+      "prioridade": "",
+      "perguntas": [
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ],
+      "grau": 104,
+      "fonte_canvas": true
+    },
+    {
+      "id": "Q1",
+      "titulo": "Q1 — características das skills",
+      "tipo": "pergunta",
+      "eixo": "Perguntas de investigação",
+      "projeto": "Tese-RELIA",
+      "estado": "ativa",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q1"
+      ],
+      "orientadoras": [
+        "silvia"
+      ],
+      "grau": 19,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Q2",
+      "titulo": "Q2 — transposição do conhecimento",
+      "tipo": "pergunta",
+      "eixo": "Perguntas de investigação",
+      "projeto": "Tese-RELIA",
+      "estado": "ativa",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q2"
+      ],
+      "orientadoras": [
+        "micaela"
+      ],
+      "grau": 15,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Q3",
+      "titulo": "Q3 — efeito face a prompts",
+      "tipo": "pergunta",
+      "eixo": "Perguntas de investigação",
+      "projeto": "Tese-RELIA",
+      "estado": "ativa",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q3"
+      ],
+      "orientadoras": [
+        "dalila"
+      ],
+      "grau": 20,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Q4",
+      "titulo": "Q4 — autoria",
+      "tipo": "pergunta",
+      "eixo": "Perguntas de investigação",
+      "projeto": "Tese-RELIA",
+      "estado": "ativa",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q4"
+      ],
+      "orientadoras": [
+        "silvia",
+        "micaela"
+      ],
+      "grau": 36,
+      "fonte_canvas": false
+    },
+    {
+      "id": "Q5",
+      "titulo": "Q5 — arquitetura situada",
+      "tipo": "pergunta",
+      "eixo": "Perguntas de investigação",
+      "projeto": "Tese-RELIA",
+      "estado": "ativa",
+      "prioridade": "nuclear",
+      "perguntas": [
+        "Q5"
+      ],
+      "orientadoras": [
+        "dalila"
+      ],
+      "grau": 55,
+      "fonte_canvas": false
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Fila",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Orientacao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Revisao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "Teste-de-autoria",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "CLAUDE",
+      "destino": "_index",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F01",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F02",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F03",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F04",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F05",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F06",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F07",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F08",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F09",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F10",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F11",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F12",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F13",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F14",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F15",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F16",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F17",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F18",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F19",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F20",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F21",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F22",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F23",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F24",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F25",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F26",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F27",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F28",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F29",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F30",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F31",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F32",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F33",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F34",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F35",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F36",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F37",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F38",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F39",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F40",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F41",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F42",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F43",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F44",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F45",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F46",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F47",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F48",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F49",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F50",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F51",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F52",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F53",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F54",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F55",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F56",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F57",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F58",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F59",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F60",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F61",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F62",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F63",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F64",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F65",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F66",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F67",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F68",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F69",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F70",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F71",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F72",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F73",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "Fila",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Catalogo",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Conformidade",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Conformidade",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F01",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F01",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F01",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F01",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F01",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F02",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F02",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F02",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F03",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F03",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F03",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F04",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F04",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F04",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F05",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F05",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F05",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F05",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F05",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F06",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F06",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F06",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F07",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F07",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F07",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F08",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F08",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F08",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F09",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F09",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F09",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F10",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F10",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F10",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F11",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F11",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F11",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F12",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F12",
+      "destino": "F11",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F12",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F13",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F13",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F13",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F14",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F14",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F14",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F15",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F15",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F15",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F15",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F15",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F16",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F16",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F16",
+      "destino": "Sintese",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "F16",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F16",
+      "destino": "Transferencia",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "F17",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F17",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F17",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F18",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F18",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F18",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F19",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F19",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F19",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F20",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F20",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F20",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F21",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F21",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F21",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F22",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F22",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F22",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F22",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F22",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F23",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F23",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F23",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F23",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F23",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F24",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F24",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F24",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F24",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F25",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F25",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F25",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F26",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F26",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F26",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F27",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F27",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F27",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F28",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F28",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F28",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F29",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F29",
+      "destino": "F32",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F29",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F29",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F29",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F29",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F30",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F30",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F30",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F30",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F31",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F31",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F31",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F32",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F32",
+      "destino": "F29",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F32",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F32",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F32",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F32",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F33",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F33",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F33",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F34",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F34",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F34",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F35",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F35",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F35",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F35",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F35",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F36",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F36",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F36",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F37",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F37",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F37",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F38",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F38",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F38",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F38",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F38",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F39",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F39",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F39",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F39",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F39",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F40",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F40",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F40",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F40",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F41",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F41",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F41",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F42",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F42",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F42",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F43",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F43",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F43",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F44",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F44",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F44",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F45",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F45",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F45",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F45",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F45",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F46",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F46",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F46",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F47",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F47",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F47",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F47",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F48",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F48",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F48",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F49",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F49",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F49",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F50",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F50",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F50",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F50",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F50",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F51",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F51",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F51",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F52",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F52",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F52",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F52",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F52",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F53",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F53",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F53",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F54",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F54",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F54",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F55",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F55",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F55",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F55",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F56",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F56",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F56",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F57",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F57",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F57",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F58",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F58",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F58",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F58",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F59",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F59",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F59",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F59",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F60",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F60",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F60",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F61",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F61",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F61",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F62",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F62",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F62",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F62",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F63",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F63",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F63",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F63",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F64",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F64",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F64",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F64",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F65",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F65",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F65",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F65",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F66",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F66",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F66",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F67",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F67",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F67",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F67",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F68",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F68",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F68",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F68",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F69",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F69",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F69",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F69",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F69",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F70",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F70",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F70",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F70",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F71",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F71",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F71",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F71",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F72",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F72",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F72",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F72",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F73",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F73",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "F73",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "F73",
+      "destino": "Transferencia",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Metodo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Revisao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Fila",
+      "destino": "Teste-de-autoria",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Integridade",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Metodo",
+      "destino": "Fila",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Metodo",
+      "destino": "Integridade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Operacao",
+      "destino": "_index",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "F40",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "Revisao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Orientacao",
+      "destino": "Teste-de-autoria",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Protocolo",
+      "destino": "Conformidade",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "Protocolo",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Protocolo",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "F22",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "F40",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Q1",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Q2",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Revisao",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F07",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F08",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F09",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F10",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F11",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F13",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F20",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F22",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F23",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F29",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F31",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F32",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F40",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F47",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F57",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F61",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Orientacao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "Sintese",
+      "destino": "Revisao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Teste-de-autoria",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Transferencia",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Transferencia",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "Transferencia",
+      "destino": "Protocolo",
+      "tipo": "canvas"
+    },
+    {
+      "origem": "Transferencia",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Catalogo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Conformidade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "F16",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "F73",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Fila",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Integridade",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Metodo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Nota",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Operacao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Orientacao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Protocolo",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Revisao",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Sintese",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Teste-de-autoria",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "_index",
+      "destino": "Transferencia",
+      "tipo": "wikilink"
+    },
+    {
+      "origem": "autoria-e-literacia-de-skills_v0.1",
+      "destino": "Q4",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "avaliacao-e-efeitos-de-skills_v0.1",
+      "destino": "Q3",
+      "tipo": "pergunta"
+    },
+    {
+      "origem": "avaliacao-e-efeitos-de-skills_v0.1",
+      "destino": "Q5",
+      "tipo": "pergunta"
+    }
+  ]
+}

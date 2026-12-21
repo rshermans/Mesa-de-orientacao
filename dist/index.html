@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>Mesa de Orientação · RELIA Skills</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-interno">
+      <div>
+        <p class="sobretitulo">Doutoramento em Ciências da Linguagem · RELIA 2.3</p>
+        <h1>Mesa de Orientação · RELIA Skills</h1>
+        <p class="subtitulo" id="subtitulo-tese">
+          Da instrução linguística à ação agentiva: conceção e validação de skills para a mediação da leitura literária
+        </p>
+      </div>
+      <div class="topo-controles">
+        <div class="meta-atualizacao" id="meta-atualizacao">
+          A carregar dados...
+        </div>
+        <div class="barra-sessao">
+          <label class="seletor-perfil" for="perfil-orientadora">
+            <span>A consultar como:</span>
+            <select id="perfil-orientadora" aria-label="Selecionar perfil ativo">
+              <option value="">Todas as orientadoras</option>
+              <option value="silvia">Prof.ª Sílvia Araújo</option>
+              <option value="micaela">Prof.ª Micaela Ramon</option>
+              <option value="dalila">Prof.ª Dalila Durães</option>
+            </select>
+          </label>
+          <a href="/logout" class="botao-sair" title="Terminar sessão">Sair</a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navegacao" aria-label="Secções do painel">
+      <button class="aba ativa" data-aba="geral" type="button">Visão geral</button>
+      <button class="aba" data-aba="orientadoras" type="button">Orientadoras</button>
+      <button class="aba" data-aba="grafo" type="button">Grafo do vault</button>
+      <button class="aba" data-aba="catalogo" type="button">Catálogo F01–F73</button>
+      <button class="aba" data-aba="parecer" id="aba-parecer" type="button">Comunicação e pareceres</button>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <div id="banner-erro" class="alerta alerta-erro" hidden></div>
+
+    <!-- Vista 1: Visão geral -->
+    <section id="vista-geral" class="vista ativa" aria-label="Visão geral">
+      <div class="aviso-governanca" id="aviso-governanca"></div>
+
+      <div class="grade-kpi" id="grade-kpi"></div>
+
+      <div class="grade-dupla">
+        <article class="cartao">
+          <h2>Decisões para a próxima reunião</h2>
+          <p class="texto-suave" id="resumo-orientacao"></p>
+          <ol class="lista-numerada" id="lista-decisoes"></ol>
+        </article>
+
+        <article class="cartao">
+          <h2 id="titulo-ata">Ata de orientação recente</h2>
+          <p class="texto-suave">Ações registadas apenas para a tese (excluindo frentes paralelas):</p>
+          <ul class="lista-simples" id="lista-ata-tese"></ul>
+          <div class="bloco-frentes" id="bloco-frentes"></div>
+        </article>
+      </div>
+
+      <article class="cartao espaco-topo">
+        <h2>Fila de coordenação</h2>
+        <div class="tabela-wrapper">
+          <table class="tabela" id="tabela-fila">
+            <thead>
+              <tr>
+                <th>Entrega e dependência</th>
+                <th>Responsável</th>
+                <th>Revisor</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="cartao espaco-topo">
+        <h2>Matriz de perguntas (Q1–Q5)</h2>
+        <div class="tabela-wrapper">
+          <table class="tabela" id="tabela-perguntas">
+            <thead>
+              <tr>
+                <th>Questão</th>
+                <th>Dados principais</th>
+                <th>Método</th>
+                <th>Indicadores</th>
+                <th>Capítulos</th>
+                <th>Ação</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- Vista 2: Orientadoras -->
+    <section id="vista-orientadoras" class="vista" aria-label="Vistas por orientadora">
+      <div class="seletor-orientadoras" id="seletor-orientadoras"></div>
+      <div id="painel-orientadora"></div>
+    </section>
+
+    <!-- Vista 3: Grafo -->
+    <section id="vista-grafo" class="vista" aria-label="Grafo interativo do vault">
+      <div class="controles-grafo">
+        <input
+          id="busca-grafo"
+          type="search"
+          placeholder="Procurar nó (ex.: F16, Q4, Sintese)..."
+          aria-label="Procurar nó no grafo"
+        />
+        <select id="filtro-tipo-grafo" aria-label="Filtrar por tipo de nota">
+          <option value="">Todos os tipos</option>
+          <option value="pergunta">Perguntas (Q1–Q5)</option>
+          <option value="fonte">Fontes (F01–F73)</option>
+          <option value="conceito">Conceitos</option>
+          <option value="sintese">Sínteses</option>
+          <option value="projeto">Projetos</option>
+          <option value="area">Áreas</option>
+          <option value="relatorio">Relatórios</option>
+        </select>
+        <select id="filtro-orientadora-grafo" aria-label="Filtrar por orientadora">
+          <option value="">Todas as orientadoras</option>
+          <option value="silvia">Prof.ª Sílvia Araújo</option>
+          <option value="micaela">Prof.ª Micaela Ramon</option>
+          <option value="dalila">Prof.ª Dalila Durães</option>
+        </select>
+        <button id="btn-resetar-grafo" class="botao-secundario" type="button">Centralizar</button>
+      </div>
+
+      <div class="layout-grafo">
+        <div class="canvas-container">
+          <canvas id="canvas-grafo" width="900" height="580"></canvas>
+          <div class="legenda-grafo" id="legenda-grafo"></div>
+        </div>
+        <aside class="detalhe-no" id="detalhe-no">
+          <h3>Detalhes do nó</h3>
+          <p class="texto-suave">Clique num nó do grafo para ver o resumo, o eixo atribuído e as ligações diretas.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Vista 4: Catálogo F01–F73 -->
+    <section id="vista-catalogo" class="vista" aria-label="Catálogo F01 a F73">
+      <div class="controles-catalogo">
+        <input
+          id="busca-catalogo"
+          type="search"
+          placeholder="Filtrar por ID, título ou tema..."
+          aria-label="Filtrar catálogo"
+        />
+        <select id="filtro-eixo" aria-label="Filtrar por eixo temático">
+          <option value="">Todos os eixos</option>
+        </select>
+        <select id="filtro-pergunta" aria-label="Filtrar por pergunta">
+          <option value="">Todas as perguntas</option>
+          <option value="Q1">Q1</option>
+          <option value="Q2">Q2</option>
+          <option value="Q3">Q3</option>
+          <option value="Q4">Q4</option>
+          <option value="Q5">Q5</option>
+        </select>
+        <select id="filtro-orientadora-cat" aria-label="Filtrar por orientadora">
+          <option value="">Todas as orientadoras</option>
+          <option value="silvia">Prof.ª Sílvia Araújo</option>
+          <option value="micaela">Prof.ª Micaela Ramon</option>
+          <option value="dalila">Prof.ª Dalila Durães</option>
+        </select>
+      </div>
+
+      <div class="layout-catalogo">
+        <div class="cartao sem-padding">
+          <div class="cabecalho-tabela-info" id="contagem-catalogo"></div>
+          <div class="tabela-wrapper">
+            <table class="tabela tabela-clicavel" id="tabela-catalogo">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Identificação</th>
+                  <th>Eixo</th>
+                  <th>Perguntas</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <aside class="detalhe-no" id="detalhe-ficha">
+          <h3>Ficha selecionada</h3>
+          <p class="texto-suave">Selecione uma linha do catálogo para ler o resumo e ver as ligações no vault.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Vista 5: Comunicação e pareceres -->
+    <section id="vista-parecer" class="vista" aria-label="Comunicação e pareceres">
+      <div class="layout-comunicacao">
+        <article class="cartao cartao-formulario">
+          <h2>Registar parecer ou comentário</h2>
+          <p class="texto-suave">
+            Os pareceres são enviados ao investigador para revisão antes de qualquer alteração no vault ou no manuscrito.
+            Após sincronização no Obsidian, as respostas ficam visíveis no histórico ao lado.
+          </p>
+
+          <form
+            id="form-parecer"
+            name="parecer-orientacao"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+          >
+            <input type="hidden" name="form-name" value="parecer-orientacao" />
+            <p hidden>
+              <label>Não preencher: <input name="bot-field" /></label>
+            </p>
+
+            <div class="grade-form">
+              <label>
+                Orientadora / autor do parecer
+                <select name="orientadora" id="campo-orientadora" required>
+                  <option value="Prof.ª Sílvia Araújo">Prof.ª Sílvia Araújo</option>
+                  <option value="Prof.ª Micaela Ramon">Prof.ª Micaela Ramon</option>
+                  <option value="Prof.ª Dalila Durães">Prof.ª Dalila Durães</option>
+                  <option value="Outro">Outro</option>
+                </select>
+              </label>
+
+              <label>
+                Projeto no vault
+                <select name="projeto" id="campo-projeto" required>
+                  <option value="Tese-RELIA">Tese-RELIA</option>
+                  <option value="Estudo-Docentes">Estudo-Docentes</option>
+                  <option value="Etica-UMinho">Etica-UMinho</option>
+                  <option value="Revisao-Bibliografica">Revisao-Bibliografica</option>
+                  <option value="Desenvolvimento-Skills">Desenvolvimento-Skills</option>
+                </select>
+              </label>
+
+              <label>
+                Tipo de parecer
+                <select name="tipo_parecer" id="campo-tipo" required>
+                  <option value="ajuste">Sugestão de ajuste</option>
+                  <option value="aprovacao">Aprovação</option>
+                  <option value="objecao">Objeção / risco</option>
+                  <option value="duvida">Dúvida para reunião</option>
+                </select>
+              </label>
+
+              <label>
+                Nota, ficha ou decisão referida
+                <input
+                  type="text"
+                  name="alvo"
+                  id="campo-alvo"
+                  placeholder="Ex.: F16, Q4, Decisão #1, C3"
+                  required
+                />
+              </label>
+            </div>
+
+            <label class="campo-bloco">
+              Parecer ou nota
+              <textarea
+                name="mensagem"
+                id="campo-mensagem"
+                rows="6"
+                placeholder="Escreva o comentário, critério a rever ou referência a conferir. Não incluir dados pessoais de participantes."
+                required
+              ></textarea>
+            </label>
+
+            <div class="acoes-form">
+              <button type="submit" class="botao-primario">Enviar parecer</button>
+              <button type="button" id="btn-exportar-md" class="botao-secundario">
+                Exportar (.md)
+              </button>
+              <button type="button" id="btn-copiar-parecer" class="botao-secundario">
+                Copiar resumo
+              </button>
+              <button type="button" id="btn-email-parecer" class="botao-secundario">
+                Enviar por email
+              </button>
+            </div>
+
+            <p id="status-parecer" class="status-parecer" role="status" aria-live="polite"></p>
+          </form>
+
+          <div id="bloco-enviados-sessao" class="bloco-enviados-sessao" hidden>
+            <div class="cabecalho-bloco-inline">
+              <h3>Enviados recentemente (neste navegador)</h3>
+              <button type="button" id="btn-limpar-sessao" class="botao-texto">Limpar lista</button>
+            </div>
+            <p class="texto-suave">
+              Estes pareceres foram enviados ao Netlify Forms e aguardam a próxima sincronização com o Obsidian.
+            </p>
+            <div id="lista-enviados-sessao" class="lista-pareceres"></div>
+          </div>
+        </article>
+
+        <article class="cartao cartao-historico">
+          <div class="cabecalho-bloco-inline">
+            <h2>Histórico de pareceres e respostas</h2>
+            <span class="texto-suave" id="contagem-historico"></span>
+          </div>
+          <p class="texto-suave">
+            Registo sincronizado a partir de <code>11_CEREBRO/01_Projects/*/Feedback/</code> com o estado e a resposta do investigador.
+          </p>
+
+          <div class="controles-historico">
+            <input
+              id="busca-historico"
+              type="search"
+              placeholder="Filtrar por alvo, texto ou resposta..."
+              aria-label="Filtrar histórico de pareceres"
+            />
+            <select id="filtro-hist-orientadora" aria-label="Filtrar histórico por orientadora">
+              <option value="">Todas as orientadoras</option>
+              <option value="silvia">Prof.ª Sílvia Araújo</option>
+              <option value="micaela">Prof.ª Micaela Ramon</option>
+              <option value="dalila">Prof.ª Dalila Durães</option>
+            </select>
+            <select id="filtro-hist-projeto" aria-label="Filtrar histórico por projeto">
+              <option value="">Todos os projetos</option>
+              <option value="Tese-RELIA">Tese-RELIA</option>
+              <option value="Estudo-Docentes">Estudo-Docentes</option>
+              <option value="Etica-UMinho">Etica-UMinho</option>
+              <option value="Revisao-Bibliografica">Revisao-Bibliografica</option>
+              <option value="Desenvolvimento-Skills">Desenvolvimento-Skills</option>
+            </select>
+            <select id="filtro-hist-estado" aria-label="Filtrar histórico por estado">
+              <option value="">Todos os estados</option>
+              <option value="recebido">Recebido</option>
+              <option value="em-analise">Em análise</option>
+              <option value="para-reuniao">Para reunião</option>
+              <option value="integrado">Integrado</option>
+              <option value="arquivado">Arquivado</option>
+            </select>
+          </div>
+
+          <div id="lista-historico-pareceres" class="lista-pareceres"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>
+      Gerado a partir de <code>11_CEREBRO/</code>, <code>00_GOVERNO/</code> e <code>01_ORIENTACAO/</code>.
+      Sem dados pessoais de participantes. Originais de <code>08_FONTES/</code> não incluídos.
+    </p>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

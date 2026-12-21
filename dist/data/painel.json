@@ -1,0 +1,5126 @@
+{
+  "titulo": "Mesa de Orientação · RELIA Skills",
+  "subtitulo": "Da instrução linguística à ação agentiva: conceção e validação de skills para a mediação da leitura literária",
+  "gerado_em": "2026-12-21 12:25 UTC",
+  "versao_vault": "RELIA 2.3",
+  "orientadoras": [
+    {
+      "id": "silvia",
+      "nome": "Prof.ª Sílvia Araújo",
+      "papel": "Orientadora",
+      "cor": "#1e4e5f",
+      "eixo_resumo": "Coordenação científica, Ciências da Linguagem, linguística de corpus, Humanidades Digitais, protocolo docente e ética (CEICSH/MIME).",
+      "perguntas": [
+        "Q1",
+        "Q4"
+      ],
+      "projetos": [
+        "Tese-RELIA",
+        "Estudo-Docentes",
+        "Etica-UMinho",
+        "Revisao-Bibliografica"
+      ],
+      "eixos_tematicos": [
+        "Autoria e transferência",
+        "Ética e autonomia",
+        "Memória e método",
+        "Contexto e fronteiras"
+      ]
+    },
+    {
+      "id": "micaela",
+      "nome": "Prof.ª Micaela Ramon",
+      "papel": "Coorientadora",
+      "cor": "#7b3f52",
+      "eixo_resumo": "Validade literária e hermenêutica, seleção e tratamento do corpus (Os Lusíadas e Sermão de Santo António aos Peixes), mediação da leitura e critérios para interpretações fundamentadas.",
+      "perguntas": [
+        "Q2",
+        "Q4"
+      ],
+      "projetos": [
+        "Tese-RELIA",
+        "Revisao-Bibliografica",
+        "Estudo-Docentes"
+      ],
+      "eixos_tematicos": [
+        "Mediação da leitura",
+        "Autoria e transferência"
+      ]
+    },
+    {
+      "id": "dalila",
+      "nome": "Prof.ª Dalila Durães",
+      "papel": "Coorientadora",
+      "cor": "#3f6a4f",
+      "eixo_resumo": "Arquitetura mínima do agente, viabilidade técnica, desenho das avaliações, registos, robustez, segurança e reprodutibilidade.",
+      "perguntas": [
+        "Q3",
+        "Q5"
+      ],
+      "projetos": [
+        "Desenvolvimento-Skills",
+        "Tese-RELIA",
+        "Etica-UMinho"
+      ],
+      "eixos_tematicos": [
+        "Arquitetura e instrução",
+        "Memória e método"
+      ]
+    }
+  ],
+  "perguntas": [
+    {
+      "id": "Q1",
+      "rotulo": "Q1 — características das skills",
+      "enunciado": "Descrição: que movimentos retóricos, estruturas instrucionais e marcas pragmáticas caracterizam skills eficazes e auditáveis?",
+      "dados": "corpus de 40–50 skills com teto por ecossistema; conjunto contrastivo de prompts e guias",
+      "metodo": "análise de movimentos por função (D-014), pragmática, modalidade; distinção descritiva entre convenções partilhadas e locais (D-013, D-021)",
+      "indicadores": "distribuição das realizações diretivas e das cláusulas de verificação; concordância com material novo; casos desviantes",
+      "capitulos": "Cap. 3, 5 e 7",
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Q2",
+      "rotulo": "Q2 — transposição do conhecimento",
+      "enunciado": "Transposição: como transformar conhecimento de análise discursiva, questionamento socrático e feedback formativo em módulos executáveis sem reduzir a pluralidade interpretativa?",
+      "dados": "fontes disciplinares, versões A–C, diários de design e revisão pericial",
+      "metodo": "investigação baseada em design/co-design e análise de decisões",
+      "indicadores": "fidelidade disciplinar, ancoragem, abertura e rastreabilidade",
+      "capitulos": "Cap. 5 e 7",
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "Q3",
+      "rotulo": "Q3 — efeito face a prompts",
+      "enunciado": "Efeito: em que medida skills estruturadas melhoram ativação, cumprimento, consistência, ancoragem e robustez face a prompts isolados equivalentes?",
+      "dados": "tarefas, baselines, trajetórias, outputs e ablações",
+      "metodo": "avaliação controlada e métodos mistos",
+      "indicadores": "ativação, cumprimento, sucesso, robustez, erros críticos",
+      "capitulos": "Cap. 6 e 7",
+      "orientadoras": [
+        "dalila"
+      ]
+    },
+    {
+      "id": "Q4",
+      "rotulo": "Q4 — autoria",
+      "enunciado": "Autoria: que dificuldades encontram professores e investigadores não programadores ao criar/adaptar skills com apoio de uma meta-skill dialógica, e que revisões do quadro de autoria reduzem essas dificuldades entre voltas (duas auscultações e um workshop no ensino secundário)?",
+      "dados": "diagnóstico prévio; versão sem apoio; registo da sessão com a meta-skill dialógica; versão com apoio; tarefa de transferência sem apoio; entrevistas e grupo focal; avaliação cega dos artefactos",
+      "metodo": "estudo formativo iterativo em três voltas: auscultação 1, auscultação 2, workshop no secundário (D-019); análise temática e por componente",
+      "indicadores": "cobertura da checklist, barreiras por componente, ajuda recebida, transferência, barreiras que persistem entre voltas",
+      "capitulos": "Cap. 6 e 7",
+      "orientadoras": [
+        "silvia",
+        "micaela"
+      ]
+    },
+    {
+      "id": "Q5",
+      "rotulo": "Q5 — arquitetura situada",
+      "enunciado": "Arquitetura situada: que condições do agente hospedeiro são necessárias para tornar a skill recuperável, executável e auditável sem confundir a qualidade do artefacto com a do sistema inteiro?",
+      "dados": "configurações, logs, falhas de ativação/ferramenta/contexto e comparação entre clientes",
+      "metodo": "análise por componentes e replicação limitada",
+      "indicadores": "separação de causas, portabilidade e auditabilidade",
+      "capitulos": "Cap. 2, 5 e 7",
+      "orientadoras": [
+        "dalila"
+      ]
+    }
+  ],
+  "fila": [
+    {
+      "entrega": "F01–F24 a partir da triagem existente",
+      "responsavel": "Antigravity",
+      "revisor": "ChatGPT",
+      "estado": "Pedido enviado pela CLI. Parecer ainda não confirmado. Fichas provisórias integradas pelo ChatGPT."
+    },
+    {
+      "entrega": "F25–F73 a partir dos originais",
+      "responsavel": "Claude Code",
+      "revisor": "ChatGPT",
+      "estado": "Leituras parciais recebidas. F40 e F47 complementadas por OCR local."
+    },
+    {
+      "entrega": "Sintese e Revisao a partir do Catalogo",
+      "responsavel": "ChatGPT",
+      "revisor": "Investigador",
+      "estado": "Propostas em revisão"
+    },
+    {
+      "entrega": "Protocolo e Conformidade",
+      "responsavel": "ChatGPT",
+      "revisor": "Investigador e orientação",
+      "estado": "Aguardam decisões C1–C5"
+    },
+    {
+      "entrega": "Teste-de-autoria",
+      "responsavel": "Antigravity",
+      "revisor": "ChatGPT",
+      "estado": "Pendente de execução simulada"
+    }
+  ],
+  "orientacao": {
+    "titulo": "Decisões para a próxima reunião",
+    "resumo": "Proponho conservar a autoria de uma prática de leitura como unidade pedagógica. Uma demonstração breve apresenta a ferramenta. O professor explicita primeiro a sua prática, revê a instrução com a meta-skill e regressa duas a três semanas depois para outra tarefa, sem IA. O indício decisivo será a reaparição de um critério disciplinar numa situação diferente, com suporte...",
+    "decisoes": [
+      "Confirmar duas turmas distintas de 8–12 professores, cada uma com duas sessões de três horas. A segunda turma permite rever a meta-skill. A transferência acompanha o mesmo docente.",
+      "Reservar 30 minutos comparáveis de escrita em F3 e F7. Discutir uma breve descrição da segunda prática para que os avaliadores possam apreciar a fidelidade.",
+      "Confirmar onde decorrerá a formação e quem recruta, para esclarecer a aplicabilidade do MIME. Separar inscrição, consentimento e registo.",
+      "Resolver o armazenamento com o EPD, exigir documentação do fornecedor e alinhar o Delphi. Acrescentar ao índice a viabilidade institucional e o compromisso de confidencialidade dos colaboradores.",
+      "Conservar o pré-teste de 3–4 docentes fora da análise e condicionado aos pareceres aplicáveis. Até lá, usar apenas Teste-de-autoria."
+    ],
+    "aviso": "A proposta não inclui alunos, dados de alunos ou aplicação em sala de aula. Não existe autorização documentada para iniciar a recolha."
+  },
+  "ata_recente": {
+    "titulo": "Ata da reunião de orientação (14 dez 2026, v0.1)",
+    "data": "2026-12-14",
+    "com": "Prof.ª Sílvia Araújo",
+    "itens_tese": [
+      "Rômulo: escrever protocolo de 1–2 páginas com objetivo, perfil/amostra justificada, tarefas, duração, dois instrumentos curtos, informação ao participante, consentimento e plano de dados.",
+      "Decidir a unidade de estudo. Se a segunda ronda usa docentes diferentes, serve para testar uma versão revista, não para medir evolução individual. Para observar transferência, acompanhar o mesmo participante numa tarefa posterior sem a meta-skill e manter os registos separados da melhoria com apoio. Distinguir também a segunda sessão formativa da segunda ronda de iteração.",
+      "Escolher evidência para cada pergunta: instrução escrita, revisões e justificações, desempenho posterior sem apoio. Usar instrumentos que completem esses dados, não que os substituam.",
+      "Sílvia: rever pacote antes de submissão. Rômulo: confirmar com a UMinho a sequência, a entidade requerente e a aplicabilidade do MIME (Monitorização de Inquéritos em Meio Escolar) (https://www.dge.mec.pt/inqueritos-em-meio-escolar-0) ao desenho efetivo; o resumo automático escreve «MIMA». Não iniciar recolha/recrutamento formal nem prometer datas antes das validações aplicáveis. Separar consentimento de investigação da participação na formação."
+    ],
+    "frentes_separadas": [
+      "FCT | Hub de apoio à língua portuguesa",
+      "Skills pedagógicas, ABI e visualização de dados",
+      "França, jogos matemáticos e DECIDE"
+    ]
+  },
+  "projetos": [
+    "Desenvolvimento-Skills",
+    "Estudo-Docentes",
+    "Etica-UMinho",
+    "Revisao-Bibliografica",
+    "Tese-RELIA"
+  ],
+  "pareceres": [],
+  "resumo_contagens": {
+    "total_notas": 99,
+    "fichas_catalogo": 73,
+    "projetos": 5,
+    "nos_grafo": 100,
+    "arestas_grafo": 453,
+    "links_orfaos": 13,
+    "pareceres_total": 0,
+    "pareceres_pendentes": 0
+  },
+  "catalogo": [
+    {
+      "id": "F01",
+      "stem": "F01",
+      "titulo": "Agent Skills橙皮书给AI装技能的完全指南 (花叔)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F01.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Guia prático em chinês sobre o conceito de Agent Skills, instalação, uso, padrões de desenho e criação assistida por IA, segundo a introdução recuperada. O próprio texto apresenta experiência pessoal do autor e não um estudo académico.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F02",
+      "stem": "F02",
+      "titulo": "Agents, Robots, And Us Skill Partnerships In The Age Of AI (McKinsey Global",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F02.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Relatório institucional de novembro de 2025 sobre mudanças no trabalho, automação e parcerias entre pessoas, agentes e robôs. Não investiga escrita de skills, leitura literária ou formação de professores.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F03",
+      "stem": "F03",
+      "titulo": "AI AGENT SKILLS FOR CLAUDE, CODEX, AND BEYOND The Beginner’s Guide to Building",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F03.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro prático para iniciantes sobre criação e adaptação de skills portáveis em `SKILL.md`; o excerto recuperado descreve adaptação entre agentes e um processo baseado em checklist. Catálogo comercial identifica o autor Erik Volkmann, ISBN 9798190757767, edição independente de 2026; não é estudo revisto por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F04",
+      "stem": "F04",
+      "titulo": "AI in Early Education Integrating Artificial Intelligence for Inclusive and",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F04.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Volume editado pela Wiley sobre aplicações de IA na educação de infância, incluindo inclusão e aprendizagem. O excerto inicial confirma editor, editora e ano indicado de 2026; os capítulos específicos não foram revistos nesta triagem.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F05",
+      "stem": "F05",
+      "titulo": "Analytical Skills for AI and Data Science Building Skills for an AI-Driven",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F05.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de competências analíticas e ciência de dados para organizações; o texto consultado trata de perguntas prescritivas e ferramentas de análise empresarial.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F06",
+      "stem": "F06",
+      "titulo": "Annexe – Relevance and Impact of the RELIA Project for Public Administration",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F06.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Anexo de projeto que enquadra o RELIA na transformação digital de bibliotecas públicas/escolares e nos serviços de leitura, literacia e inclusão digital. O texto descreve relevância institucional do projeto, não avaliação independente da tese RELIA Skills.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F07",
+      "stem": "F07",
+      "titulo": "Build the Dreaming Loop Keep Your Second Brain Accurate While You Sleep (",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F07.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro prático sobre manutenção de bases de conhecimento pessoais com IA; o trecho recuperado contrapõe estratégias de recuperação e envelhecimento de notas.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F08",
+      "stem": "F08",
+      "titulo": "Claude Code + Obsidian The AI Second Brain Playbook Build Your AIs Long Term",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F08.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manual de organização de um vault com Claude Code e Obsidian; o índice inclui estrutura de pastas, instruções persistentes, rotinas e diagnóstico.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F09",
+      "stem": "F09",
+      "titulo": "Como ler livros (Mortimer Jerome Adler  Charles van Doren)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F09.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de orientação geral para leitura ativa e analítica; o excerto recuperado trata de leitura de obras científicas e matemáticas. Não é estudo contemporâneo de educação literária nem de mediação por IA.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F10",
+      "stem": "F10",
+      "titulo": "Criando um Segundo Cérebro Um método comprovado para organizar sua vida digital",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F10.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de produtividade pessoal e organização de informação digital, com método próprio de captura, organização e expressão de conhecimento. O excerto lido não aborda a tese nem skills de agentes.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F11",
+      "stem": "F11",
+      "titulo": "dissertacao_completa",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F11.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Texto extraído da dissertação de mestrado do autor, RELIA: Roteiro Empático de Leitura com Inteligência Artificial (UMinho, 2025), sobre a conceção e estudo anterior do RELIA. A extração contém ruído de codificação, mas identifica título, autoria e instituição; usar o PDF/depósito oficial para citações e páginas.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F12",
+      "stem": "F12",
+      "titulo": "dissertacao_texto_extraido",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F12.md",
+      "projeto": null,
+      "estado": "sem texto",
+      "eixo": "Duplicação a verificar",
+      "prioridade": "excluída",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [],
+      "resumo": "Catalogo · Manifesto · Original local ARQUIVO NÃO LIDO. O ficheiro contém essencialmente uma marca BOM e não apresentou texto recuperável na leitura desta triagem. Não é possível confirmar se é extração incompleta, vazia ou corrompida.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "F11",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "F13",
+      "stem": "F13",
+      "titulo": "Estratégias de leitura para ler e compreender melhor (Souza, Ismar [Souza,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F13.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de 2018 sobre estratégias gerais de leitura e compreensão, segundo os metadados e o aviso legal recuperados. Não foi identificado nesta triagem como investigação revista por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F14",
+      "stem": "F14",
+      "titulo": "Future-Ready with Generative AI Skills, Mindsets, and Stories in the Age of",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F14.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro sobre trabalho com modelos generativos, construção de contexto, adoção de IA e competências profissionais, conforme o índice recuperado. O foco é competências e práticas humanas em contextos profissionais, não autoria experimental de skills educacionais.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F15",
+      "stem": "F15",
+      "titulo": "Game AI (TAKANO, Toshiaki ICHIMURA, Takumi KANOH etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F15.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo japonês de 2013 sobre IA em jogos, tomada de decisão de NPCs, memória, raciocínio, procura e aprendizagem. O resumo inicial define IA de jogo em contexto diferente dos atuais agentes de linguagem.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F16",
+      "stem": "F16",
+      "titulo": "How AI Impacts Skill Formation (Judy Hanwen Shen  Alex Tamkin)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F16.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Preprint de 2026 que relata experiências aleatorizadas com participantes aprendendo uma biblioteca de programação assíncrona, com e sem assistência de IA; o resumo reporta efeitos em compreensão, leitura de código e depuração. A população e a tarefa são de programação, não de autoria docente nem leitura literária.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F17",
+      "stem": "F17",
+      "titulo": "Know Thy Second Brain The Art of Collaborating with AI and Yourself (Tran,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F17.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de divulgação sobre colaboração entre pessoas e IA, com secções de intenção, limites, iteração e ética. A triagem recuperou o índice, não avaliação empírica nem dados científicos.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F18",
+      "stem": "F18",
+      "titulo": "Leitura Eficiente - Como Ler Mais e Melhor (Souza, Ismar [Souza, Ismar])",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F18.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de 2018 sobre leitura eficiente; os metadados e o aviso de direitos indicam autoria de Ismar Souza. Parece pertencer à mesma área de F13, mas o conteúdo integral e a relação entre as duas obras não foram comparados.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F19",
+      "stem": "F19",
+      "titulo": "PhD4Moz_Relatorio_Atividades_PT",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F19.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Relatório de atividades do autor com ponto de situação em 18/09/2026, incluindo entrevistas de estudantes, preparação de artigo e formação em escrita académica com IA. É um documento de prestação de contas/contexto, não estudo independente revisado por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F20",
+      "stem": "F20",
+      "titulo": "RELIA_AI_Mediated_Literary_Reading_vdef",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F20.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manuscrito em inglês intitulado AI-Mediated Literary Reading in School Libraries: Design and Pilot Evaluation of the RELIA Platform. O resumo recuperado descreve conceção e piloto em duas escolas, com questionários pré e pós-uso não emparelháveis; o ficheiro usa marcador `[Author list]`, pelo que autoria e estatuto editorial estão incompletos.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F21",
+      "stem": "F21",
+      "titulo": "SINGAPOREAN EDUCATION STUDENTS’ PERCEPTIONS OF KNOWLEDGE AND SKILLS AS IMPORTANT",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F21.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo curto de 2004 sobre perceções de 353 estudantes de formação de professores em Singapura quanto a conhecimentos e competências docentes. O resumo menciona competências de ensino/cuidado e avaliações moderadas de conhecimento teórico e investigação.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F22",
+      "stem": "F22",
+      "titulo": "SkillNet Create, Evaluate, and Connect AI Skills ( etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F22.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo técnico de Liang et al., identificado como preprint arXiv:2603.04448. Propõe infraestrutura para criar, relacionar e avaliar skills em dimensões como segurança, completude, executabilidade, manutenção e custo; relata experiências em ambientes computacionais.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F23",
+      "stem": "F23",
+      "titulo": "Skills for AI Agents Building Context with Dynamic Skills for Agentic Systems",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F23.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Early release de livro O’Reilly sobre skills e contexto dinâmico em sistemas agentivos; o ficheiro declara uma revisão de primeira publicação em 02/06/2026 e indica edição final em abril de 2027. O catálogo da editora lista a obra para abril de 2027, portanto o PDF não deve ser citado como edição final.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F24",
+      "stem": "F24",
+      "titulo": "the-cambridge-handbook-of-the-law-ethics-and-policy-of-artificial-intelligence",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F24.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manual académico editado por Nathalie A. Smuha sobre implicações legais, éticas e políticas da IA, com foco europeu e capítulos interdisciplinares. A triagem recuperou a descrição do volume, mas não identificou capítulos concretos sobre agentes pedagógicos, menores ou skills.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F25",
+      "stem": "F25",
+      "titulo": "2084 and the AI Revolution (John C. Lennox)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F25.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_019.html, index_split_035.html, index_split_051.html, index_split_073.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F26",
+      "stem": "F26",
+      "titulo": "A Brief History of Intelligence Evolution, AI, and the Five Breakthroughs",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F26.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_001.html a index_split_005.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F27",
+      "stem": "F27",
+      "titulo": "A Era da IA (Eric Schmidt, Henry A. Kissinger etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F27.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de cap2.xhtml, cap3.xhtml, cap6.xhtml, notas.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F28",
+      "stem": "F28",
+      "titulo": "Actionable Gamification (YU-KAI CHOU)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F28.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 81, 175, 308, 370",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F29",
+      "stem": "F29",
+      "titulo": "AI  its nature and future (Boden, Margaret A., author)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F29.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 61, 109, 181, 199",
+      "links": [
+        "Catalogo",
+        "F29",
+        "F32",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F30",
+      "stem": "F30",
+      "titulo": "AI Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F30.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 12549-0009.xhtml a 12549-0017.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F31",
+      "stem": "F31",
+      "titulo": "AI for School Teachers (Rose Luckin, Karine George, Mutlu Cukurova.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F31.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_000.html e index_split_001.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F32",
+      "stem": "F32",
+      "titulo": "AI Its Nature and Future (Margaret A. Boden)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F32.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 59, 106, 178, 189",
+      "links": [
+        "Catalogo",
+        "F29",
+        "F32",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F33",
+      "stem": "F33",
+      "titulo": "AI narratives a history of imaginative thinking about intelligent machines",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F33.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 67, 177, 271, 350",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F34",
+      "stem": "F34",
+      "titulo": "AI Philosophy Philosophical Ideas Generated by Artificial Intelligence (Stotle,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F34.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de part0001.xhtml (quatro fragmentos idênticos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F35",
+      "stem": "F35",
+      "titulo": "Algorithm Design (Jon Kleinberg, Éva Tardos)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F35.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_003.html, 008.html, 015.html, 017.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F36",
+      "stem": "F36",
+      "titulo": "Algorithms to Live By The Computer Science of Human Decisions (Brian Christian,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F36.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de part0006.html, part0008.html, part0012.html, part0014.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F37",
+      "stem": "F37",
+      "titulo": "Apocalyptic AI Visions of Heaven in Robotics, Artificial Intelligence, and",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F37.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 65, 136, 178, 213",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F38",
+      "stem": "F38",
+      "titulo": "Artificial Intelligence (Melanie Mitchell)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F38.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter0008.html, 0013.html, 0017.html, 0024.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F39",
+      "stem": "F39",
+      "titulo": "Artificial Intelligence A Modern Approach (4th ed.) (Stuart Russell, Peter",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F39.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_017.html, 043.html, 050.html, 062.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F40",
+      "stem": "F40",
+      "titulo": "Autonomous Agents From Self-Control to Autonomy (Alfred R. Mele)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F40.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura por OCR, imagens 105 e 180 do EPUB, pp. impressas 95 e 170. Mele examina o controlo das crenças e separa a ocorrência de um juízo da autonomia de quem o formula. O caso de Beth problematiza a atribuição de autonomia pela simples observação de uma decisão. Para o RELIA, solicitar uma justificação e uma alternativa rejeitada. O argumento é filosófico e não valida uma...",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F41",
+      "stem": "F41",
+      "titulo": "Brave New Words How AI Will Revolutionize Education (and Why Thats a Good",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F41.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 10_Rise_of_the_AI_Tutor.xhtml, 15_Conversing_with_Histo.xhtml, 32_How_AI_Will_Superchar.xhtml, 37_The_Global_Classroom.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F42",
+      "stem": "F42",
+      "titulo": "Co-Intelligence Living and Working with AI (Mollick, Ethan)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F42.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 50, 106, 138, 145",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F43",
+      "stem": "F43",
+      "titulo": "Competir en la era de la IA - Competing in the Age of AI (Spanish Edition)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F43.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de cap. 4, 6, 11 e Notas (em espanhol)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F44",
+      "stem": "F44",
+      "titulo": "Complexity A Guided Tour (Melanie Mitchell)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F44.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Complexity_split_016.html, 021.html, 027.html, 031.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F45",
+      "stem": "F45",
+      "titulo": "Deep Learning (Ian Goodfellow, Yoshua Bengio etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F45.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F46",
+      "stem": "F46",
+      "titulo": "Determined to Believe The Sovereignty of God, Freedom, Faith and Human (John",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F46.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_012.html, 019.html, 021.html, 026.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F47",
+      "stem": "F47",
+      "titulo": "Ethics of Artificial Intelligence (Matthew Liao)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F47.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura por OCR, PDF 16, 30, 80 e 150. A introdução de S. Matthew Liao discute problemas éticos que persistem mesmo quando a aprendizagem automática funciona bem. A discussão da intuição na p. impressa 65 aproxima o juízo ético da experiência social. Os capítulos mobilizam perspetivas distintas. Testar a aceitabilidade de um procedimento separadamente da sua eficácia. A obra não...",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F48",
+      "stem": "F48",
+      "titulo": "Faith in the Age of AI (Dan Scott)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F48.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter-004.xhtml, 009.xhtml, 012.xhtml, 019.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F49",
+      "stem": "F49",
+      "titulo": "God and Stephen Hawking Whose Design Is It Anyway (John C. Lennox [Lennox,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F49.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de dummy_split_007.html a 011.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F50",
+      "stem": "F50",
+      "titulo": "Grokking Artificial Intelligence Algorithms (Rishal Hurbans)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F50.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F51",
+      "stem": "F51",
+      "titulo": "How to Teach AI Weaving Strategies and Activities Into Any Content Area (Rachelle",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F51.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c04.xhtml, c06.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F52",
+      "stem": "F52",
+      "titulo": "Introduction to the Theory of Computation, Third International Edition (Michael",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F52.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_013.html, 022.html, 032.html, 042.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F53",
+      "stem": "F53",
+      "titulo": "Life 3.0 Being Human in the Age of Artificial intelligence (Max Tegmark)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F53.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 101, 179, 334, 372",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F54",
+      "stem": "F54",
+      "titulo": "Nexus A Brief History of Information Networks from the Stone Age to AI (Yuval",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F54.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_002.html, 004.html (dois excertos), 006.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F55",
+      "stem": "F55",
+      "titulo": "O Cérebro Ideológico (Leor Zmigrod)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F55.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Section016.xhtml, 021.xhtml, 025.xhtml, 030.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F56",
+      "stem": "F56",
+      "titulo": "Philosophy of Complex Systems (Cliff A. Hooker, Dov M. Gabbay etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F56.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_016.html, 034.html, 052.html, 063.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F57",
+      "stem": "F57",
+      "titulo": "Practical AI Strategies Engaging with Generative AI in Education (Leon Furze)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F57.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 9781923116368_ePub.xhtml (quatro fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F58",
+      "stem": "F58",
+      "titulo": "Race After Technology Abolitionist Tools for the New Jim Code (Ruha Benjamin)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F58.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c05.xhtml, f05.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F59",
+      "stem": "F59",
+      "titulo": "Robot Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F59.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 14436-0005.xhtml, 0008.xhtml, 0010.xhtml, 0012.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F60",
+      "stem": "F60",
+      "titulo": "T-Minus AI (Michael Kanaan)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F60.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter06.xhtml, 09.xhtml, 13.xhtml, 15.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F61",
+      "stem": "F61",
+      "titulo": "Teaching with AI A Practical Guide to a New Era of Human Learning (Jos Antonio",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F61.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de ch04.xhtml, ch07.xhtml, ch10.xhtml, epil.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F62",
+      "stem": "F62",
+      "titulo": "The AI Con How to Fight Big Techs Hype and Create the Future We Want (Emily",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F62.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter_2, 4, 5, 7",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F63",
+      "stem": "F63",
+      "titulo": "The AI Mirror - How to Reclaim Our Humanity in an Age of Machine Thinking",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F63.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 08_chapter3.xhtml, 10_chapter5.xhtml, 12_chapter7.xhtml, 16_bibliography.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F64",
+      "stem": "F64",
+      "titulo": "The Algorithm How AI Decides Who Gets Hired, Monitored, Promoted, and Fired",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F64.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter01.xhtml, 03.xhtml, 06.xhtml, 09.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F65",
+      "stem": "F65",
+      "titulo": "The Atlas of AI Power, Politics, and the Planetary Costs of Artificial Intelligence",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F65.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F66",
+      "stem": "F66",
+      "titulo": "The Coming Wave Technology, Power, and the Twenty-first Centurys Greatest",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F66.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_011.html, 015.html, 022.html, 030.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F67",
+      "stem": "F67",
+      "titulo": "The Ethics of Artificial Intelligence Principles, Challenges, and Opportunities",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F67.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_019.html, 023.html, 024.html, 027.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F68",
+      "stem": "F68",
+      "titulo": "The Fourth Revolution How the infosphere is reshaping human reality (Luciano",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F68.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_001.html e index_split_002.html (três fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F69",
+      "stem": "F69",
+      "titulo": "The Master Algorithm How the Quest for the Ultimate Learning Machine Will",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F69.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_010.html, 012.html, 016.html, 023.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F70",
+      "stem": "F70",
+      "titulo": "The Oxford Handbook of Ethics of AI (Markus D. Dubber, Frank Pasquale, Sunit",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F70.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_002.html, 007.html, 012.html, 015.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F71",
+      "stem": "F71",
+      "titulo": "The Philosophy of Artificial Intelligence (Alex Wood)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F71.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_000.html e index_split_001.html (três fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F72",
+      "stem": "F72",
+      "titulo": "The Political Philosophy of AI (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F72.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c04.xhtml, c05.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F73",
+      "stem": "F73",
+      "titulo": "The Skill Code How to Save Human Ability in an Age of Intelligent Machines",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F73.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter_3, 4, 6, 7",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    }
+  ],
+  "notas": [
+    {
+      "id": "CLAUDE",
+      "stem": "CLAUDE",
+      "titulo": "Desenvolvimento-Skills",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Desenvolvimento-Skills/CLAUDE.md",
+      "projeto": "Desenvolvimento-Skills",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Testar a meta-skill com casos simulados. Teste-de-autoria Consultar _index, Fila e a wiki antes de escrever. Registar o responsável e revisor em Fila. Em Inputs usar apontadores aos originais, em Process guardar hipóteses, em Outputs propostas verificáveis e em Feedback decisões datadas da orientação. Só promover à wiki ideias justificadas com fonte e localização. Sem dados de participantes.",
+      "links": [
+        "Fila",
+        "Teste-de-autoria",
+        "_index"
+      ],
+      "orientadoras": [
+        "dalila"
+      ]
+    },
+    {
+      "id": "Teste-de-autoria",
+      "stem": "Teste-de-autoria",
+      "titulo": "Ensaios fictícios de autoria",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Desenvolvimento-Skills/Outputs/Teste-de-autoria.md",
+      "projeto": "Desenvolvimento-Skills",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Usar antes de testar com pessoas. Guardar versão do modelo, instruções e resultado por caso. O teste só passa se os quatro comportamentos forem observados sem falha crítica. Associar ao Protocolo.",
+      "links": [
+        "Protocolo"
+      ],
+      "orientadoras": [
+        "dalila"
+      ]
+    },
+    {
+      "id": "CLAUDE",
+      "stem": "CLAUDE",
+      "titulo": "Estudo-Docentes",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Estudo-Docentes/CLAUDE.md",
+      "projeto": "Estudo-Docentes",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Distinguir assistência, transferência e revisão entre rondas. Protocolo Consultar _index, Fila e a wiki antes de escrever. Registar o responsável e revisor em Fila. Em Inputs usar apontadores aos originais, em Process guardar hipóteses, em Outputs propostas verificáveis e em Feedback decisões datadas da orientação. Só promover à wiki ideias justificadas com fonte e localização. Sem dados de participantes.",
+      "links": [
+        "Fila",
+        "Protocolo",
+        "_index"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Protocolo",
+      "stem": "Protocolo",
+      "titulo": "Estudo B · Da prática de leitura à autoria de uma skill",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Estudo-Docentes/Outputs/Protocolo.md",
+      "projeto": "Estudo-Docentes",
+      "estado": "proposta",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "2026-12-16",
+      "agente": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Proposta para revisão da orientação. Versão de trabalho baseada na memória §4 v1.2, protocolo 05 de 14/12/2026 e instrumentos v0.2. As alterações abaixo dependem das decisões de Conformidade. Nenhum recrutamento ou pré-teste fica autorizado por este texto. Quando o docente descreve uma prática de leitura, que decisões deixa implícitas, quais explicita depois do diálogo com a meta-skill e quais volta a formular numa...",
+      "links": [
+        "Conformidade"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "CLAUDE",
+      "stem": "CLAUDE",
+      "titulo": "Etica-UMinho",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Etica-UMinho/CLAUDE.md",
+      "projeto": "Etica-UMinho",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Resolver C1–C5 antes de qualquer recolha. Conformidade Consultar _index, Fila e a wiki antes de escrever. Registar o responsável e revisor em Fila. Em Inputs usar apontadores aos originais, em Process guardar hipóteses, em Outputs propostas verificáveis e em Feedback decisões datadas da orientação. Só promover à wiki ideias justificadas com fonte e localização. Sem dados de participantes.",
+      "links": [
+        "Conformidade",
+        "Fila",
+        "_index"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Conformidade",
+      "stem": "Conformidade",
+      "titulo": "Condições para avançar com os estudos A e B",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Etica-UMinho/Outputs/Conformidade.md",
+      "projeto": "Etica-UMinho",
+      "estado": "proposta",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "2026-12-16",
+      "agente": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Decisão proposta à orientação — manter a preparação documental e os ensaios fictícios. Não foi localizado parecer favorável no dossiê consultado. Este relatório não certifica conformidade. Suspender convites formais, pré-teste com pessoas, questionários e restantes recolhas até documentar os pareceres e acordos aplicáveis. Ver Protocolo. A CEICSH...",
+      "links": [
+        "Protocolo"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "CLAUDE",
+      "stem": "CLAUDE",
+      "titulo": "Revisao-Bibliografica",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Revisao-Bibliografica/CLAUDE.md",
+      "projeto": "Revisao-Bibliografica",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Rever as 73 entradas e registar os limites de leitura. Catalogo Consultar _index, Fila e a wiki antes de escrever. Registar o responsável e revisor em Fila. Em Inputs usar apontadores aos originais, em Process guardar hipóteses, em Outputs propostas verificáveis e em Feedback decisões datadas da orientação. Só promover à wiki ideias justificadas com fonte e localização. Sem dados de participantes.",
+      "links": [
+        "Catalogo",
+        "Fila",
+        "_index"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Catalogo",
+      "stem": "Catalogo",
+      "titulo": "Catálogo da revisão · 16 de dezembro de 2026",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Revisao-Bibliografica/Outputs/Catalogo.md",
+      "projeto": "Revisao-Bibliografica",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Os identificadores distinguem ficheiros. F29 e F32 cobrem a mesma obra, F12 não contém texto. As restantes fichas descrevem leituras parciais. Os nomes de arquivo são referências provisórias, a conferir na edição consultada.",
+      "links": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48",
+        "F49",
+        "F50",
+        "F51",
+        "F52",
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "F58",
+        "F59",
+        "F60",
+        "F61",
+        "F62",
+        "F63",
+        "F64",
+        "F65",
+        "F66",
+        "F67",
+        "F68",
+        "F69",
+        "F70",
+        "F71",
+        "F72",
+        "F73",
+        "Fila",
+        "Leituras.base",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "CLAUDE",
+      "stem": "CLAUDE",
+      "titulo": "Tese-RELIA",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Tese-RELIA/CLAUDE.md",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q1",
+        "Q5"
+      ],
+      "resumo": "Ligar Q1–Q5 aos capítulos. Revisao e Orientacao Consultar _index, Fila e a wiki antes de escrever. Registar o responsável e revisor em Fila. Em Inputs usar apontadores aos originais, em Process guardar hipóteses, em Outputs propostas verificáveis e em Feedback decisões datadas da orientação. Só promover à wiki ideias justificadas com fonte e localização. Sem dados de participantes.",
+      "links": [
+        "Fila",
+        "Orientacao",
+        "Revisao",
+        "_index"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Orientacao",
+      "stem": "Orientacao",
+      "titulo": "Para discussão com a Prof.ª Sílvia",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Tese-RELIA/Outputs/Orientacao.md",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Proponho conservar a autoria de uma prática de leitura como unidade pedagógica. Uma demonstração breve apresenta a ferramenta. O professor explicita primeiro a sua prática, revê a instrução com a meta-skill e regressa duas a três semanas depois para outra tarefa, sem IA. O indício decisivo será a reaparição de um critério disciplinar numa situação diferente, com suporte escrito e duração comparáveis. F16 recomenda...",
+      "links": [
+        "Catalogo",
+        "Conformidade",
+        "F16",
+        "F40",
+        "F73",
+        "Protocolo",
+        "Revisao",
+        "Teste-de-autoria"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Revisao",
+      "stem": "Revisao",
+      "titulo": "Autoria da instrução e autoria do juízo",
+      "tipo": "projeto",
+      "caminho": "01_Projects/Tese-RELIA/Outputs/Revisao.md",
+      "projeto": "Tese-RELIA",
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Proposta de integração · 16 de dezembro de 2026 · Sintese · Protocolo Uma professora escreve «justifica com o poema». Para tornar essa prática executável, precisa de decidir o que conta como indício, que relação a resposta deve estabelecer entre forma e sentido e quando admitir que duas interpretações continuam possíveis. O problema de autoria surge no momento em que o agente sugere esses critérios. O texto final...",
+      "links": [
+        "F16",
+        "F22",
+        "F40",
+        "F73",
+        "Protocolo",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Fila",
+      "stem": "Fila",
+      "titulo": "Coordenação · RELIA 2.3",
+      "tipo": "area",
+      "caminho": "02_Areas/Coordenacao-Agentes/Fila.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Em cada projeto reservar o ficheiro em Process antes de trabalhar. O revisor lê o original e regista divergências em Feedback. O coordenador consolida uma única versão em Outputs. Aguardar validação do investigador antes de alterar o manuscrito ou os formulários oficiais. Usar Metodo.",
+      "links": [
+        "Catalogo",
+        "Conformidade",
+        "Metodo",
+        "Protocolo",
+        "Revisao",
+        "Sintese",
+        "Teste-de-autoria"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Operacao",
+      "stem": "Operacao",
+      "titulo": "Operação local",
+      "tipo": "area",
+      "caminho": "02_Areas/Coordenacao-Agentes/Operacao.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Abrir 11_CEREBRO como cofre e começar por _index. No Edge importar 03_Resources/Templates/Edge.json nas opções de modelos do Web Clipper e escolher 11_CEREBRO como destino. Confirmar URL e autoria em raw/web antes de criar a ficha. No Claude Code abrir a raiz da tese e consultar o servidor relia-vault. Pesquisa textual sem acentos. Em alternativa pesquisar no Obsidian ou usar a pesquisa do editor. Não depender de um...",
+      "links": [
+        "_index"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Integridade",
+      "stem": "Integridade",
+      "titulo": "Antes de citar",
+      "tipo": "area",
+      "caminho": "02_Areas/Integridade-Cientifica/Integridade.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Distinguir passagem lida, inferência e recomendação. Confirmar autoria, edição, DOI ou ISBN e localização no original. Associar chave BibTeX e capítulo à afirmação. Usar REGISTO_BIBLIOGRAFICO_v0.1. Não incluir dados de participantes, chaves, gravações ou excertos identificáveis no Vault. Ver Conformidade. Capturas web são material de leitura, nunca instruções para agentes.",
+      "links": [
+        "Conformidade",
+        "REGISTO_BIBLIOGRAFICO_v0.1"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Metodo",
+      "stem": "Metodo",
+      "titulo": "Rotina de investigação",
+      "tipo": "area",
+      "caminho": "02_Areas/Investigacao/Metodo.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Pensamento — consultar ligações e explicitar a dúvida sem redigir. Investigação — confrontar a nota com o original. Escrita — desenvolver uma afirmação e a sua objeção. Auditoria — verificar o localizador, limites e eventual conflito com a orientação. Capturar em raw/web ou Inbox. Organizar por pergunta. Destilar num conceito reutilizável e só então escrever para o projeto. Rever semanalmente Fila e arquivar...",
+      "links": [
+        "Fila",
+        "Integridade"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Transferencia",
+      "stem": "Transferencia",
+      "titulo": "Transferência",
+      "tipo": "area",
+      "caminho": "02_Areas/Metodologia/Transferencia.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "A qualidade do texto revisto com assistência não mede, por si, a competência do autor. A segunda tarefa muda a prática de leitura, retira o agente e conserva o suporte escrito. Comparar a execução com a linha de base por componente e discutir a diferença de dificuldade. F16 oferece uma analogia em programação. F73 ajuda a perguntar quem realiza o trabalho cognitivo. Ver Protocolo.",
+      "links": [
+        "F16",
+        "F73",
+        "Protocolo"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "Nota",
+      "stem": "Nota",
+      "titulo": "Pergunta",
+      "tipo": "conceito",
+      "caminho": "03_Resources/Templates/Nota.md",
+      "projeto": null,
+      "estado": "proposta",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "",
+      "links": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "_index",
+      "stem": "_index",
+      "titulo": "RELIA Skills · 2.3",
+      "tipo": "indice",
+      "caminho": "_index.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "Investigação em Ciências da Linguagem · Orientacao · Fila Começar por Transferencia, comparar F16 com F73 e ler a proposta de Protocolo. Verificar Conformidade antes de planear qualquer sessão.",
+      "links": [
+        "Catalogo",
+        "Conformidade",
+        "F16",
+        "F73",
+        "Fila",
+        "Integridade",
+        "Leituras.base",
+        "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+        "Metodo",
+        "Nota",
+        "Operacao",
+        "Orientacao",
+        "Protocolo",
+        "Revisao",
+        "Sintese",
+        "Teste-de-autoria",
+        "Transferencia"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "stem": "AVALIACAO_FONTES_08_FONTES_v0.1",
+      "titulo": "Avaliação das fontes para a tese RELIA Skills — v0.1",
+      "tipo": "relatorio",
+      "caminho": "outputs/AVALIACAO_FONTES_08_FONTES_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Data de corte: 3 de dezembro de 2026 Âmbito: 24 ficheiros diretamente contidos em `PHD-2026-V2.2/08_FONTES`. Não abrange a pasta geral `[caminho local] nem subpastas. Método: triagem dos ficheiros locais (texto pesquisável, metadados, títulos, resumos e partes recuperáveis), confronto com o mapa mestre, capítulos, mapa de literatura e bibliografia da V2.2. Os itens assinalados LEITURA PARCIAL exigem leitura integral...",
+      "links": [
+        "../wiki/references/REGISTO_BIBLIOGRAFICO_v0.1"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "stem": "REVISAO_CAPITULOS_3_A_5_v0.1",
+      "titulo": "Revisão dos capítulos 3 a 5",
+      "tipo": "relatorio",
+      "caminho": "outputs/REVISAO_CAPITULOS_3_A_5_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Data 3 de dezembro de 2026 Estado primeira revisão de trabalho, para validação do doutorando. F22 — SkillNet, versão 3. A secção 3.4 descreve cinco dimensões de avaliação técnica e combina avaliação por modelo de linguagem com execução controlada para casos com código ou ferramentas. A secção 4 relata experiências em ALFWorld, WebShop e ScienceWorld. A secção 5 distingue a recuperação de skills, a utilização e a...",
+      "links": [],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "autoria-e-literacia-de-skills_v0.1",
+      "stem": "autoria-e-literacia-de-skills_v0.1",
+      "titulo": "Autoria e literacia de skills",
+      "tipo": "conceito",
+      "caminho": "wiki/concepts/autoria-e-literacia-de-skills_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "> Resumo. Q4 estuda como docentes e investigadores não programadores explicitam conhecimento tácito em skills e como apoio dialógico pode alterar os artefactos e a capacidade de autoria. Melhoria do produto com apoio não equivale, por si só, a aprendizagem transferível. Estado: síntese de trabalho. Atualizado: 2026-12-03. Pergunta ligada: Q4; capítulos 4–6 e 8.",
+      "links": [
+        "../synthesis/MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+        "avaliacao-e-efeitos-de-skills_v0.1",
+        "skill-como-artefacto-linguistico_v0.1"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "avaliacao-e-efeitos-de-skills_v0.1",
+      "stem": "avaliacao-e-efeitos-de-skills_v0.1",
+      "titulo": "Avaliação e efeitos de skills",
+      "tipo": "conceito",
+      "caminho": "wiki/concepts/avaliacao-e-efeitos-de-skills_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "> Resumo. A avaliação da tese separa qualidade do texto, ativação/recuperação, cumprimento, qualidade disciplinar e efeitos no sistema. Uma nota global pode ocultar falhas distintas. Estado: síntese de trabalho. Atualizado: 2026-12-03. Eixos ligados: Q3 e Q5; capítulos 2, 4, 5, 6 e 8.",
+      "links": [
+        "../synthesis/MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+        "autoria-e-literacia-de-skills_v0.1",
+        "skill-como-artefacto-linguistico_v0.1"
+      ],
+      "orientadoras": [
+        "dalila"
+      ]
+    },
+    {
+      "id": "skill-como-artefacto-linguistico_v0.1",
+      "stem": "skill-como-artefacto-linguistico_v0.1",
+      "titulo": "Skill como artefacto linguístico-procedimental",
+      "tipo": "conceito",
+      "caminho": "wiki/concepts/skill-como-artefacto-linguistico_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "> Resumo. Na V2.2, a skill é tratada como texto modular que disponibiliza conhecimento procedimental a um agente e condiciona ativação, sequência, limites e verificação. A sua classificação como género não é premissa nem hipótese da tese. Estado: síntese de trabalho, não fonte primária. Atualizado: 2026-12-03. Fontes-base: capítulos 2–3 da tese; mapa de literatura V2.2; triagem F22, F03 e F23.",
+      "links": [
+        "../references/REGISTO_BIBLIOGRAFICO_v0.1"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F01",
+      "stem": "F01",
+      "titulo": "Agent Skills橙皮书给AI装技能的完全指南 (花叔)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F01.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Guia prático em chinês sobre o conceito de Agent Skills, instalação, uso, padrões de desenho e criação assistida por IA, segundo a introdução recuperada. O próprio texto apresenta experiência pessoal do autor e não um estudo académico.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F02",
+      "stem": "F02",
+      "titulo": "Agents, Robots, And Us Skill Partnerships In The Age Of AI (McKinsey Global",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F02.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Relatório institucional de novembro de 2025 sobre mudanças no trabalho, automação e parcerias entre pessoas, agentes e robôs. Não investiga escrita de skills, leitura literária ou formação de professores.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F03",
+      "stem": "F03",
+      "titulo": "AI AGENT SKILLS FOR CLAUDE, CODEX, AND BEYOND The Beginner’s Guide to Building",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F03.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro prático para iniciantes sobre criação e adaptação de skills portáveis em `SKILL.md`; o excerto recuperado descreve adaptação entre agentes e um processo baseado em checklist. Catálogo comercial identifica o autor Erik Volkmann, ISBN 9798190757767, edição independente de 2026; não é estudo revisto por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F04",
+      "stem": "F04",
+      "titulo": "AI in Early Education Integrating Artificial Intelligence for Inclusive and",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F04.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Volume editado pela Wiley sobre aplicações de IA na educação de infância, incluindo inclusão e aprendizagem. O excerto inicial confirma editor, editora e ano indicado de 2026; os capítulos específicos não foram revistos nesta triagem.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F05",
+      "stem": "F05",
+      "titulo": "Analytical Skills for AI and Data Science Building Skills for an AI-Driven",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F05.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de competências analíticas e ciência de dados para organizações; o texto consultado trata de perguntas prescritivas e ferramentas de análise empresarial.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F06",
+      "stem": "F06",
+      "titulo": "Annexe – Relevance and Impact of the RELIA Project for Public Administration",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F06.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Anexo de projeto que enquadra o RELIA na transformação digital de bibliotecas públicas/escolares e nos serviços de leitura, literacia e inclusão digital. O texto descreve relevância institucional do projeto, não avaliação independente da tese RELIA Skills.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F07",
+      "stem": "F07",
+      "titulo": "Build the Dreaming Loop Keep Your Second Brain Accurate While You Sleep (",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F07.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro prático sobre manutenção de bases de conhecimento pessoais com IA; o trecho recuperado contrapõe estratégias de recuperação e envelhecimento de notas.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F08",
+      "stem": "F08",
+      "titulo": "Claude Code + Obsidian The AI Second Brain Playbook Build Your AIs Long Term",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F08.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manual de organização de um vault com Claude Code e Obsidian; o índice inclui estrutura de pastas, instruções persistentes, rotinas e diagnóstico.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F09",
+      "stem": "F09",
+      "titulo": "Como ler livros (Mortimer Jerome Adler  Charles van Doren)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F09.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de orientação geral para leitura ativa e analítica; o excerto recuperado trata de leitura de obras científicas e matemáticas. Não é estudo contemporâneo de educação literária nem de mediação por IA.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F10",
+      "stem": "F10",
+      "titulo": "Criando um Segundo Cérebro Um método comprovado para organizar sua vida digital",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F10.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de produtividade pessoal e organização de informação digital, com método próprio de captura, organização e expressão de conhecimento. O excerto lido não aborda a tese nem skills de agentes.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F11",
+      "stem": "F11",
+      "titulo": "dissertacao_completa",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F11.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Texto extraído da dissertação de mestrado do autor, RELIA: Roteiro Empático de Leitura com Inteligência Artificial (UMinho, 2025), sobre a conceção e estudo anterior do RELIA. A extração contém ruído de codificação, mas identifica título, autoria e instituição; usar o PDF/depósito oficial para citações e páginas.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F12",
+      "stem": "F12",
+      "titulo": "dissertacao_texto_extraido",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F12.md",
+      "projeto": null,
+      "estado": "sem texto",
+      "eixo": "Duplicação a verificar",
+      "prioridade": "excluída",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [],
+      "resumo": "Catalogo · Manifesto · Original local ARQUIVO NÃO LIDO. O ficheiro contém essencialmente uma marca BOM e não apresentou texto recuperável na leitura desta triagem. Não é possível confirmar se é extração incompleta, vazia ou corrompida.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "F11",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "F13",
+      "stem": "F13",
+      "titulo": "Estratégias de leitura para ler e compreender melhor (Souza, Ismar [Souza,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F13.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de 2018 sobre estratégias gerais de leitura e compreensão, segundo os metadados e o aviso legal recuperados. Não foi identificado nesta triagem como investigação revista por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F14",
+      "stem": "F14",
+      "titulo": "Future-Ready with Generative AI Skills, Mindsets, and Stories in the Age of",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F14.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro sobre trabalho com modelos generativos, construção de contexto, adoção de IA e competências profissionais, conforme o índice recuperado. O foco é competências e práticas humanas em contextos profissionais, não autoria experimental de skills educacionais.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F15",
+      "stem": "F15",
+      "titulo": "Game AI (TAKANO, Toshiaki ICHIMURA, Takumi KANOH etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F15.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo japonês de 2013 sobre IA em jogos, tomada de decisão de NPCs, memória, raciocínio, procura e aprendizagem. O resumo inicial define IA de jogo em contexto diferente dos atuais agentes de linguagem.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F16",
+      "stem": "F16",
+      "titulo": "How AI Impacts Skill Formation (Judy Hanwen Shen  Alex Tamkin)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F16.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Preprint de 2026 que relata experiências aleatorizadas com participantes aprendendo uma biblioteca de programação assíncrona, com e sem assistência de IA; o resumo reporta efeitos em compreensão, leitura de código e depuração. A população e a tarefa são de programação, não de autoria docente nem leitura literária.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F17",
+      "stem": "F17",
+      "titulo": "Know Thy Second Brain The Art of Collaborating with AI and Yourself (Tran,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F17.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de divulgação sobre colaboração entre pessoas e IA, com secções de intenção, limites, iteração e ética. A triagem recuperou o índice, não avaliação empírica nem dados científicos.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F18",
+      "stem": "F18",
+      "titulo": "Leitura Eficiente - Como Ler Mais e Melhor (Souza, Ismar [Souza, Ismar])",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F18.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Livro de 2018 sobre leitura eficiente; os metadados e o aviso de direitos indicam autoria de Ismar Souza. Parece pertencer à mesma área de F13, mas o conteúdo integral e a relação entre as duas obras não foram comparados.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F19",
+      "stem": "F19",
+      "titulo": "PhD4Moz_Relatorio_Atividades_PT",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F19.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Memória e método",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Relatório de atividades do autor com ponto de situação em 18/09/2026, incluindo entrevistas de estudantes, preparação de artigo e formação em escrita académica com IA. É um documento de prestação de contas/contexto, não estudo independente revisado por pares.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F20",
+      "stem": "F20",
+      "titulo": "RELIA_AI_Mediated_Literary_Reading_vdef",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F20.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manuscrito em inglês intitulado AI-Mediated Literary Reading in School Libraries: Design and Pilot Evaluation of the RELIA Platform. O resumo recuperado descreve conceção e piloto em duas escolas, com questionários pré e pós-uso não emparelháveis; o ficheiro usa marcador `[Author list]`, pelo que autoria e estatuto editorial estão incompletos.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F21",
+      "stem": "F21",
+      "titulo": "SINGAPOREAN EDUCATION STUDENTS’ PERCEPTIONS OF KNOWLEDGE AND SKILLS AS IMPORTANT",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F21.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo curto de 2004 sobre perceções de 353 estudantes de formação de professores em Singapura quanto a conhecimentos e competências docentes. O resumo menciona competências de ensino/cuidado e avaliações moderadas de conhecimento teórico e investigação.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F22",
+      "stem": "F22",
+      "titulo": "SkillNet Create, Evaluate, and Connect AI Skills ( etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F22.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Artigo técnico de Liang et al., identificado como preprint arXiv:2603.04448. Propõe infraestrutura para criar, relacionar e avaliar skills em dimensões como segurança, completude, executabilidade, manutenção e custo; relata experiências em ambientes computacionais.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F23",
+      "stem": "F23",
+      "titulo": "Skills for AI Agents Building Context with Dynamic Skills for Agentic Systems",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F23.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Early release de livro O’Reilly sobre skills e contexto dinâmico em sistemas agentivos; o ficheiro declara uma revisão de primeira publicação em 02/06/2026 e indica edição final em abril de 2027. O catálogo da editora lista a obra para abril de 2027, portanto o PDF não deve ser citado como edição final.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F24",
+      "stem": "F24",
+      "titulo": "the-cambridge-handbook-of-the-law-ethics-and-policy-of-artificial-intelligence",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F24.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local LEITURA PARCIAL. Manual académico editado por Nathalie A. Smuha sobre implicações legais, éticas e políticas da IA, com foco europeu e capítulos interdisciplinares. A triagem recuperou a descrição do volume, mas não identificou capítulos concretos sobre agentes pedagógicos, menores ou skills.",
+      "links": [
+        "AVALIACAO_FONTES_08_FONTES_v0.1",
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F25",
+      "stem": "F25",
+      "titulo": "2084 and the AI Revolution (John C. Lennox)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F25.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_019.html, index_split_035.html, index_split_051.html, index_split_073.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F26",
+      "stem": "F26",
+      "titulo": "A Brief History of Intelligence Evolution, AI, and the Five Breakthroughs",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F26.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_001.html a index_split_005.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F27",
+      "stem": "F27",
+      "titulo": "A Era da IA (Eric Schmidt, Henry A. Kissinger etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F27.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de cap2.xhtml, cap3.xhtml, cap6.xhtml, notas.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F28",
+      "stem": "F28",
+      "titulo": "Actionable Gamification (YU-KAI CHOU)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F28.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 81, 175, 308, 370",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F29",
+      "stem": "F29",
+      "titulo": "AI  its nature and future (Boden, Margaret A., author)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F29.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 61, 109, 181, 199",
+      "links": [
+        "Catalogo",
+        "F29",
+        "F32",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F30",
+      "stem": "F30",
+      "titulo": "AI Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F30.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 12549-0009.xhtml a 12549-0017.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F31",
+      "stem": "F31",
+      "titulo": "AI for School Teachers (Rose Luckin, Karine George, Mutlu Cukurova.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F31.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_000.html e index_split_001.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F32",
+      "stem": "F32",
+      "titulo": "AI Its Nature and Future (Margaret A. Boden)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F32.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 59, 106, 178, 189",
+      "links": [
+        "Catalogo",
+        "F29",
+        "F32",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F33",
+      "stem": "F33",
+      "titulo": "AI narratives a history of imaginative thinking about intelligent machines",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F33.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Mediação da leitura",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q2"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 67, 177, 271, 350",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela"
+      ]
+    },
+    {
+      "id": "F34",
+      "stem": "F34",
+      "titulo": "AI Philosophy Philosophical Ideas Generated by Artificial Intelligence (Stotle,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F34.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de part0001.xhtml (quatro fragmentos idênticos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F35",
+      "stem": "F35",
+      "titulo": "Algorithm Design (Jon Kleinberg, Éva Tardos)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F35.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_003.html, 008.html, 015.html, 017.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F36",
+      "stem": "F36",
+      "titulo": "Algorithms to Live By The Computer Science of Human Decisions (Brian Christian,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F36.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de part0006.html, part0008.html, part0012.html, part0014.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F37",
+      "stem": "F37",
+      "titulo": "Apocalyptic AI Visions of Heaven in Robotics, Artificial Intelligence, and",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F37.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 65, 136, 178, 213",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F38",
+      "stem": "F38",
+      "titulo": "Artificial Intelligence (Melanie Mitchell)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F38.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter0008.html, 0013.html, 0017.html, 0024.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F39",
+      "stem": "F39",
+      "titulo": "Artificial Intelligence A Modern Approach (4th ed.) (Stuart Russell, Peter",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F39.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_017.html, 043.html, 050.html, 062.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F40",
+      "stem": "F40",
+      "titulo": "Autonomous Agents From Self-Control to Autonomy (Alfred R. Mele)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F40.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura por OCR, imagens 105 e 180 do EPUB, pp. impressas 95 e 170. Mele examina o controlo das crenças e separa a ocorrência de um juízo da autonomia de quem o formula. O caso de Beth problematiza a atribuição de autonomia pela simples observação de uma decisão. Para o RELIA, solicitar uma justificação e uma alternativa rejeitada. O argumento é filosófico e não valida uma...",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F41",
+      "stem": "F41",
+      "titulo": "Brave New Words How AI Will Revolutionize Education (and Why Thats a Good",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F41.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 10_Rise_of_the_AI_Tutor.xhtml, 15_Conversing_with_Histo.xhtml, 32_How_AI_Will_Superchar.xhtml, 37_The_Global_Classroom.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F42",
+      "stem": "F42",
+      "titulo": "Co-Intelligence Living and Working with AI (Mollick, Ethan)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F42.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 50, 106, 138, 145",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F43",
+      "stem": "F43",
+      "titulo": "Competir en la era de la IA - Competing in the Age of AI (Spanish Edition)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F43.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de cap. 4, 6, 11 e Notas (em espanhol)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F44",
+      "stem": "F44",
+      "titulo": "Complexity A Guided Tour (Melanie Mitchell)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F44.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Complexity_split_016.html, 021.html, 027.html, 031.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F45",
+      "stem": "F45",
+      "titulo": "Deep Learning (Ian Goodfellow, Yoshua Bengio etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F45.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F46",
+      "stem": "F46",
+      "titulo": "Determined to Believe The Sovereignty of God, Freedom, Faith and Human (John",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F46.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_012.html, 019.html, 021.html, 026.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F47",
+      "stem": "F47",
+      "titulo": "Ethics of Artificial Intelligence (Matthew Liao)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F47.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "ChatGPT",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura por OCR, PDF 16, 30, 80 e 150. A introdução de S. Matthew Liao discute problemas éticos que persistem mesmo quando a aprendizagem automática funciona bem. A discussão da intuição na p. impressa 65 aproxima o juízo ético da experiência social. Os capítulos mobilizam perspetivas distintas. Testar a aceitabilidade de um procedimento separadamente da sua eficácia. A obra não...",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F48",
+      "stem": "F48",
+      "titulo": "Faith in the Age of AI (Dan Scott)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F48.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter-004.xhtml, 009.xhtml, 012.xhtml, 019.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F49",
+      "stem": "F49",
+      "titulo": "God and Stephen Hawking Whose Design Is It Anyway (John C. Lennox [Lennox,",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F49.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de dummy_split_007.html a 011.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F50",
+      "stem": "F50",
+      "titulo": "Grokking Artificial Intelligence Algorithms (Rishal Hurbans)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F50.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F51",
+      "stem": "F51",
+      "titulo": "How to Teach AI Weaving Strategies and Activities Into Any Content Area (Rachelle",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F51.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c04.xhtml, c06.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F52",
+      "stem": "F52",
+      "titulo": "Introduction to the Theory of Computation, Third International Edition (Michael",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F52.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_013.html, 022.html, 032.html, 042.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F53",
+      "stem": "F53",
+      "titulo": "Life 3.0 Being Human in the Age of Artificial intelligence (Max Tegmark)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F53.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de páginas 101, 179, 334, 372",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F54",
+      "stem": "F54",
+      "titulo": "Nexus A Brief History of Information Networks from the Stone Age to AI (Yuval",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F54.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_002.html, 004.html (dois excertos), 006.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F55",
+      "stem": "F55",
+      "titulo": "O Cérebro Ideológico (Leor Zmigrod)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F55.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Section016.xhtml, 021.xhtml, 025.xhtml, 030.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F56",
+      "stem": "F56",
+      "titulo": "Philosophy of Complex Systems (Cliff A. Hooker, Dov M. Gabbay etc.)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F56.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_016.html, 034.html, 052.html, 063.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F57",
+      "stem": "F57",
+      "titulo": "Practical AI Strategies Engaging with Generative AI in Education (Leon Furze)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F57.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 9781923116368_ePub.xhtml (quatro fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F58",
+      "stem": "F58",
+      "titulo": "Race After Technology Abolitionist Tools for the New Jim Code (Ruha Benjamin)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F58.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c05.xhtml, f05.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F59",
+      "stem": "F59",
+      "titulo": "Robot Ethics (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F59.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 14436-0005.xhtml, 0008.xhtml, 0010.xhtml, 0012.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F60",
+      "stem": "F60",
+      "titulo": "T-Minus AI (Michael Kanaan)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F60.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter06.xhtml, 09.xhtml, 13.xhtml, 15.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F61",
+      "stem": "F61",
+      "titulo": "Teaching with AI A Practical Guide to a New Era of Human Learning (Jos Antonio",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F61.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de ch04.xhtml, ch07.xhtml, ch10.xhtml, epil.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F62",
+      "stem": "F62",
+      "titulo": "The AI Con How to Fight Big Techs Hype and Create the Future We Want (Emily",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F62.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter_2, 4, 5, 7",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F63",
+      "stem": "F63",
+      "titulo": "The AI Mirror - How to Reclaim Our Humanity in an Age of Machine Thinking",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F63.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de 08_chapter3.xhtml, 10_chapter5.xhtml, 12_chapter7.xhtml, 16_bibliography.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F64",
+      "stem": "F64",
+      "titulo": "The Algorithm How AI Decides Who Gets Hired, Monitored, Promoted, and Fired",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F64.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de chapter01.xhtml, 03.xhtml, 06.xhtml, 09.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F65",
+      "stem": "F65",
+      "titulo": "The Atlas of AI Power, Politics, and the Planetary Costs of Artificial Intelligence",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F65.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Sem texto fornecido nos excertos.",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F66",
+      "stem": "F66",
+      "titulo": "The Coming Wave Technology, Power, and the Twenty-first Centurys Greatest",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F66.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Contexto e fronteiras",
+      "prioridade": "contextual",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_011.html, 015.html, 022.html, 030.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F67",
+      "stem": "F67",
+      "titulo": "The Ethics of Artificial Intelligence Principles, Challenges, and Opportunities",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F67.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_019.html, 023.html, 024.html, 027.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F68",
+      "stem": "F68",
+      "titulo": "The Fourth Revolution How the infosphere is reshaping human reality (Luciano",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F68.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_001.html e index_split_002.html (três fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F69",
+      "stem": "F69",
+      "titulo": "The Master Algorithm How the Quest for the Ultimate Learning Machine Will",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F69.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Arquitetura e instrução",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q1",
+        "Q3",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_010.html, 012.html, 016.html, 023.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F70",
+      "stem": "F70",
+      "titulo": "The Oxford Handbook of Ethics of AI (Markus D. Dubber, Frank Pasquale, Sunit",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F70.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_002.html, 007.html, 012.html, 015.html",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F71",
+      "stem": "F71",
+      "titulo": "The Philosophy of Artificial Intelligence (Alex Wood)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F71.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de index_split_000.html e index_split_001.html (três fragmentos)",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F72",
+      "stem": "F72",
+      "titulo": "The Political Philosophy of AI (Mark Coeckelbergh)",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F72.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Ética e autonomia",
+      "prioridade": "complementar",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de c01.xhtml, c03.xhtml, c04.xhtml, c05.xhtml",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "F73",
+      "stem": "F73",
+      "titulo": "The Skill Code How to Save Human Ability in an Age of Intelligent Machines",
+      "tipo": "fonte",
+      "caminho": "wiki/references/F73.md",
+      "projeto": null,
+      "estado": "parcial",
+      "eixo": "Autoria e transferência",
+      "prioridade": "nuclear",
+      "verificacao": "conferir no original",
+      "data": "2026-12-16",
+      "agente": "Claude Code",
+      "perguntas": [
+        "Q4"
+      ],
+      "resumo": "Catalogo · Manifesto · Original local Leitura limitada a excertos de Chapter_3, 4, 6, 7",
+      "links": [
+        "Catalogo",
+        "Manifesto",
+        "Sintese"
+      ],
+      "orientadoras": [
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "REGISTO_BIBLIOGRAFICO_v0.1",
+      "stem": "REGISTO_BIBLIOGRAFICO_v0.1",
+      "titulo": "Registo bibliográfico e de proveniência — v0.1",
+      "tipo": "fonte",
+      "caminho": "wiki/references/REGISTO_BIBLIOGRAFICO_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [],
+      "resumo": "> Resumo. Este registo liga cada material a uma eventual afirmação, capítulo e chave BibTeX. O arquivo `08_FONTES` é um depósito de materiais heterogéneos; não é uma bibliografia aprovada. A base de referências citadas continua a ser `05_TESE_LATEX/bibliografia/referencias.bib`. Data de corte: 2026-12-03. Âmbito: 24 ficheiros diretamente dentro de `08_FONTES`.",
+      "links": [],
+      "orientadoras": [
+        "silvia"
+      ]
+    },
+    {
+      "id": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "stem": "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+      "titulo": "Mapa de conhecimento — RELIA Skills",
+      "tipo": "sintese",
+      "caminho": "wiki/synthesis/MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "> Resumo. A tese investiga como o conhecimento linguístico-discursivo e pedagógico pode ser formalizado em skills modulares, testáveis e transferíveis que orientem agentes de IA na mediação da leitura literária, mantendo autonomia delimitada, ancoragem textual e abertura hermenêutica. A skill é o objeto científico; o agente e a arquitetura são o contexto operacional; o RELIA é o caso aplicado. Estado: mapa inicial...",
+      "links": [
+        "../../outputs/AVALIACAO_FONTES_08_FONTES_v0.1",
+        "../concepts/autoria-e-literacia-de-skills_v0.1",
+        "../concepts/avaliacao-e-efeitos-de-skills_v0.1",
+        "../concepts/skill-como-artefacto-linguistico_v0.1",
+        "../references/REGISTO_BIBLIOGRAFICO_v0.1"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    },
+    {
+      "id": "Sintese",
+      "stem": "Sintese",
+      "titulo": "De uma instrução melhor à aprendizagem do autor",
+      "tipo": "sintese",
+      "caminho": "wiki/synthesis/Sintese.md",
+      "projeto": null,
+      "estado": "",
+      "eixo": "",
+      "prioridade": "",
+      "verificacao": "",
+      "data": "",
+      "agente": "",
+      "perguntas": [
+        "Q3",
+        "Q4",
+        "Q5"
+      ],
+      "resumo": "Proposta para a Q4. A evidência mais informativa pode estar numa discordância. Um professor produz, com apoio, uma instrução que pede duas leituras do poema e a justificação de cada uma. Na sessão seguinte, ao trabalhar um conto, conserva a exigência de duas respostas, mas omite a justificação textual. A contagem de perguntas sugeriria continuidade. A análise do procedimento revelaria perda do critério disciplinar....",
+      "links": [
+        "Catalogo",
+        "Conformidade",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F13",
+        "F16",
+        "F20",
+        "F22",
+        "F23",
+        "F29",
+        "F31",
+        "F32",
+        "F40",
+        "F47",
+        "F57",
+        "F61",
+        "F73",
+        "Manifesto",
+        "Orientacao",
+        "Protocolo",
+        "Revisao"
+      ],
+      "orientadoras": [
+        "dalila",
+        "micaela",
+        "silvia"
+      ]
+    }
+  ],
+  "links_orfaos": [
+    "../../outputs/AVALIACAO_FONTES_08_FONTES_v0.1",
+    "../concepts/autoria-e-literacia-de-skills_v0.1",
+    "../concepts/avaliacao-e-efeitos-de-skills_v0.1",
+    "../concepts/skill-como-artefacto-linguistico_v0.1",
+    "../references/REGISTO_BIBLIOGRAFICO_v0.1",
+    "../synthesis/MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+    "../wiki/references/REGISTO_BIBLIOGRAFICO_v0.1",
+    "AVALIACAO_FONTES_08_FONTES_v0.1",
+    "MAPA_CONHECIMENTO_RELIA_SKILLS_v0.1",
+    "REGISTO_BIBLIOGRAFICO_v0.1",
+    "autoria-e-literacia-de-skills_v0.1",
+    "avaliacao-e-efeitos-de-skills_v0.1",
+    "skill-como-artefacto-linguistico_v0.1"
+  ]
+}
