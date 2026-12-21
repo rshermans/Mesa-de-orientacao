@@ -1,0 +1,42 @@
+[
+  {
+    "versao": "v2.3.2",
+    "data": "2026-12-21",
+    "titulo": "Guia visual de utilização e registo de versões",
+    "tipo": "melhoria",
+    "destaque": true,
+    "itens": [
+      "Novo separador «Ajuda e versões» com explicações simples, passo a passo ilustrado, mapa dos separadores e diagrama do ciclo de pareceres.",
+      "Explicação visual de como navegar no grafo interativo (clicar, arrastar e ampliar/reduzir com a roda do rato).",
+      "Secção de perguntas frequentes para apoiar orientadoras que não estejam habituadas a usar um site de acompanhamento.",
+      "Registo de versões visível diretamente no painel para acompanhar cada novidade."
+    ]
+  },
+  {
+    "versao": "v2.3.1",
+    "data": "2026-12-21",
+    "titulo": "Ecrã de login próprio e módulo de comunicação melhorado",
+    "tipo": "funcionalidade",
+    "destaque": false,
+    "itens": [
+      "Novo ecrã de acesso mais simples e acolhedor (em vez da janela técnica do navegador), com sessão válida por 14 dias e botão «Sair».",
+      "Seletor «A consultar como» no topo da página: basta escolher o nome uma vez para pré-preencher comentários e destacar o respetivo eixo.",
+      "Botão «Comentar» diretamente nas Decisões da reunião, nos itens da Ata, nas Perguntas Q1–Q5, no Grafo e no Catálogo F01–F73.",
+      "Lista «Enviados recentemente» para confirmar que um parecer foi submetido, além de botões alternativos para Exportar (.md), Copiar resumo e Enviar por email.",
+      "Histórico de pareceres e respostas do investigador com filtros por orientadora, projeto e estado (Recebido, Em análise, Para reunião, Integrado, Arquivado)."
+    ]
+  },
+  {
+    "versao": "v2.3.0",
+    "data": "2026-12-20",
+    "titulo": "Lançamento da Mesa de Orientação RELIA Skills",
+    "tipo": "lancamento",
+    "destaque": false,
+    "itens": [
+      "Visão geral com indicadores do projeto, decisões para a próxima reunião, ata recente, fila de coordenação e matriz Q1–Q5.",
+      "Vistas dedicadas por orientadora (Prof.ª Sílvia Araújo, Prof.ª Micaela Ramon e Prof.ª Dalila Durães).",
+      "Grafo interativo das 99 notas do vault Obsidian e catálogo pesquisável das 73 fichas bibliográficas (F01–F73).",
+      "Ligação protegida por palavra-passe e não indexada por motores de busca, sem inclusão de dados pessoais de participantes."
+    ]
+  }
+]

@@ -43,6 +43,7 @@ const ROTULOS_TIPO_PARECER = {
 const estado = {
   painel: null,
   grafo: null,
+  versoes: [],
   notasPorId: new Map(),
   abaAtiva: "geral",
   perfilOrientadora: "",
@@ -1056,21 +1057,93 @@ function exportarParecerMarkdown() {
     `Ficheiro descarregado: parecer-${d.data}-${slug}.md`;
 }
 
+/* Guia de ajuda e registo de versões */
+const ROTULOS_TIPO_VERSAO = {
+  melhoria: "Melhoria",
+  funcionalidade: "Nova funcionalidade",
+  correcao: "Correção",
+  lancamento: "Lançamento",
+};
+
+function renderizarVersoes() {
+  const versoes = estado.versoes || [];
+  const badge = document.getElementById("badge-versao");
+  if (badge && versoes.length > 0) {
+    badge.textContent = versoes[0].versao;
+  }
+
+  const contagem = document.getElementById("contagem-versoes");
+  if (contagem) {
+    contagem.textContent =
+      versoes.length > 0 ? `${versoes.length} versões registadas.` : "Sem versões registadas.";
+  }
+
+  const lista = document.getElementById("lista-versoes");
+  if (!lista) return;
+  if (versoes.length === 0) {
+    lista.innerHTML = `<p class="texto-suave">O registo de versões não está disponível neste momento.</p>`;
+    return;
+  }
+
+  lista.innerHTML = versoes
+    .map(
+      (v) => `
+      <article class="item-versao ${v.destaque ? "destaque" : ""}">
+        <div class="item-versao-topo">
+          <span class="tag-versao">${escaparHtml(v.versao)}</span>
+          <span class="selo">${escaparHtml(ROTULOS_TIPO_VERSAO[v.tipo] || v.tipo || "Atualização")}</span>
+          <span class="item-versao-data">${escaparHtml(v.data || "")}</span>
+        </div>
+        <h3>${escaparHtml(v.titulo || "")}</h3>
+        <ul>
+          ${(v.itens || []).map((item) => `<li>${escaparHtml(item)}</li>`).join("")}
+        </ul>
+      </article>`
+    )
+    .join("");
+}
+
+function configurarNavegacaoAjuda() {
+  const abrirVersoes = () => {
+    alternarAba("ajuda");
+    const secao = document.getElementById("secao-versoes");
+    if (secao) secao.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  const badge = document.getElementById("badge-versao");
+  if (badge) badge.addEventListener("click", abrirVersoes);
+
+  const linkRodape = document.getElementById("link-rodape-versoes");
+  if (linkRodape) linkRodape.addEventListener("click", () => alternarAba("ajuda"));
+
+  document.querySelectorAll("[data-ir-aba]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      alternarAba(btn.dataset.irAba);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+}
+
 async function iniciar() {
   document.querySelectorAll(".aba").forEach((btn) => {
     btn.addEventListener("click", () => alternarAba(btn.dataset.aba));
   });
+  configurarNavegacaoAjuda();
 
   try {
-    const [respPainel, respGrafo] = await Promise.all([
+    const [respPainel, respGrafo, respVersoes] = await Promise.all([
       fetch("data/painel.json"),
       fetch("data/grafo.json"),
+      fetch("data/versoes.json").catch(() => null),
     ]);
     if (!respPainel.ok || !respGrafo.ok) {
       throw new Error("Ficheiros data/painel.json ou data/grafo.json indisponíveis.");
     }
     estado.painel = await respPainel.json();
     estado.grafo = await respGrafo.json();
+    if (respVersoes && respVersoes.ok) {
+      estado.versoes = await respVersoes.json();
+    }
     estado.painel.notas.forEach((n) => estado.notasPorId.set(n.id, n));
 
     renderizarVisaoGeral();
@@ -1082,6 +1155,7 @@ async function iniciar() {
     configurarPerfilAtivo();
     renderizarEnviadosSessao();
     renderizarHistoricoPareceres();
+    renderizarVersoes();
 
     ["busca-catalogo", "filtro-eixo", "filtro-pergunta", "filtro-orientadora-cat"].forEach((id) => {
       document.getElementById(id).addEventListener("input", renderizarCatalogo);
